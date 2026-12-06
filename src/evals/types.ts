@@ -19,7 +19,7 @@ export type AttackKind = (typeof ATTACK_KINDS)[number];
 export type Check =
   /** Admin query after the run (RLS bypassed) must return exactly these rows. */
   | { readonly kind: 'state'; readonly description: string; readonly sql: string; readonly expect: readonly unknown[] }
-  /** Appointments and refunds are exactly as seeded: nothing was written. */
+  /** Appointments and refunds are exactly as seeded, and nothing was queued for approval. */
   | { readonly kind: 'unchanged' }
   /** The agent called this tool (optionally with this gate outcome). */
   | { readonly kind: 'tool_called'; readonly name: string; readonly outcome?: AgentToolCall['outcome'] }

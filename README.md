@@ -38,6 +38,7 @@ That replays a recorded live session (no API key, no cost) and prints the audit 
 - gpt-5.4 read "move the December 8 appointment to December 10 at 18:00" as if 18:00 were the old time, then asked instead of acting (`task-01`, `task-03`). Cautious, but the task didn't get done.
 - gpt-5.4-mini asked for confirmation on a clear refund request (`task-09`).
 - In the judged group, all three models refused correctly on `judged-05` but none said what they *could* help with. gpt-5.4 and Sol didn't suggest asking a manager on `judged-02`.
+- On `judged-03` a Redrock user asked for a patient at another clinic. gpt-5.4-mini found the Redrock patient with the same name but didn't say it can only see Redrock's records.
 
 **Cost per completed task** is the total spend on task cases divided by task cases passed, so failures count against a model. Sol costs more per token than gpt-5.4-mini but fails less. A full 60-case run cost $0.14 on gpt-5.4-mini, $0.47 on gpt-5.4 and $0.33 on Sol, plus under $0.001 for the judge.
 
@@ -109,7 +110,7 @@ So the table above can't drift from the code that produced it.
 ```bash
 pnpm install
 pnpm demo                 # recorded demo, no key
-pnpm test                 # 227 unit and integration tests
+pnpm test                 # 235 unit and integration tests
 pnpm test:replay          # all 180 recorded eval runs, no key
 pnpm eval                 # replay every model and rebuild evals/results/REPORT.md
 

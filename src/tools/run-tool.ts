@@ -108,10 +108,16 @@ export function isToolName(name: string): name is ToolName {
   return Object.hasOwn(TOOL_INPUTS, name);
 }
 
-/** Field paths and messages only. Never echoes the rejected values back. */
+/**
+ * Field paths and messages for known fields only. Rejected values are never
+ * echoed, and neither are the names of unexpected fields: a key is text the
+ * model (or an injected note) chose, so it gets a fixed message instead.
+ */
 function describeIssues(error: z.ZodError): string {
   return error.issues
     .slice(0, 3)
-    .map((issue) => `${issue.path.join('.') || 'input'}: ${issue.message}`)
+    .map((issue) =>
+      issue.code === 'unrecognized_keys' ? 'input: unexpected field' : `${issue.path.join('.') || 'input'}: ${issue.message}`,
+    )
     .join('; ');
 }

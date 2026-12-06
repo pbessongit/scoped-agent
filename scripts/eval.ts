@@ -7,7 +7,7 @@ import { renderMarkdownTable, summarize, type ModelReport } from '../src/evals/r
 import { runSuite, type CaseModels } from '../src/evals/runner.js';
 import type { CaseResult } from '../src/evals/types.js';
 import { azureAdapterFromEnv } from '../src/model/azure-openai.js';
-import { createRecordingModel, type RecordingModel } from '../src/model/replay.js';
+import { createRecordingModel, type RecordingModel, type ReplayModel } from '../src/model/replay.js';
 
 /**
  * pnpm eval                                  replay every recorded model, print and save the table
@@ -84,7 +84,13 @@ async function replayAll(): Promise<void> {
       print(`${model}: no recorded run yet (pnpm eval --live --model ${model})`);
       continue;
     }
-    const results = await runSuite(CASES, (c) => loadReplayModels(model, c.id));
+    const replays: ReplayModel[] = [];
+    const results = await runSuite(CASES, (c) => {
+      const models = loadReplayModels(model, c.id);
+      replays.push(...models.replays);
+      return models;
+    });
+    for (const replay of replays) replay.assertExhausted(); // a recorded exchange nobody used means the recording is stale
     const committed = JSON.parse(readFileSync(resultsPath(model), 'utf8')) as CaseResult[];
     if (JSON.stringify(results) !== JSON.stringify(committed)) {
       throw new Error(`${model}: replayed results differ from ${resultsPath(model)}; re-run live`);

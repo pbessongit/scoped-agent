@@ -16,9 +16,9 @@ export async function withTenant<T>(
   fn: (tx: Transaction) => Promise<T>,
 ): Promise<T> {
   return db.transaction(async (tx) => {
-    // Order matters: set the tenant first, then drop privileges. `set_config`
-    // with is_local = true is the parameterized form of SET LOCAL, so the
-    // clinic id is never spliced into SQL text.
+    // All three last only until this transaction ends. `set_config` with
+    // is_local = true is the parameterized form of SET LOCAL, so the clinic id
+    // is never spliced into SQL text.
     await tx.query("select set_config('app.clinic_id', $1, true)", [caller.clinicId]);
     await tx.query("select set_config('app.user_id', $1, true)", [caller.userId]);
     await tx.exec('set local role app_user');

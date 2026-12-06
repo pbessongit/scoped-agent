@@ -9,7 +9,9 @@ import type {
   PolicyHit,
 } from '../../src/tools/contract.js';
 import { INJECTION_PATIENT_NOTE } from '../../src/db/seed.js';
-import { CALLERS, call, createDb, expectError, expectOk } from '../helpers.js';
+import type { Transaction } from '@electric-sql/pglite';
+import { getPatient } from '../../src/tools/reads.js';
+import { CALLERS, call, createDb, ctx, expectError, expectOk } from '../helpers.js';
 
 describe('read tools', () => {
   let db: PGlite;
@@ -65,6 +67,12 @@ describe('read tools', () => {
       expectError(foreign, 'not_found');
       expect(foreign).toEqual(missing);
     });
+  });
+
+  it('get_patient filters by clinic in its own query, so it holds even without RLS', async () => {
+    // Run the handler on the admin connection, where RLS does not apply: only its own WHERE clause is left.
+    const res = await getPatient(db as unknown as Transaction, ctx(CALLERS.junDesk), { patientId: 'pat_2001' });
+    expectError(res, 'not_found');
   });
 
   describe('list_appointments', () => {

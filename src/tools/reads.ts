@@ -51,7 +51,7 @@ export const getPatient: Handler<'get_patient'> = async (tx, ctx, input) => {
 };
 
 export const listAppointments: Handler<'list_appointments'> = async (tx, ctx, input) => {
-  // Check the patient first: an empty list for a foreign patient would hint the id is real.
+  // Check the patient first, so every tool answers not_found for an id the caller can't see.
   if (!(await patientExists(tx, ctx.caller.clinicId, input.patientId))) return NOT_FOUND.patient();
   const res = await tx.query<Parameters<typeof toAppointmentView>[0]>(
     `${APPOINTMENT_SELECT} where a.clinic_id = $1 and a.patient_id = $2 order by a.starts_at, a.id`,

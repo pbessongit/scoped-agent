@@ -11,8 +11,8 @@
  *    filter cannot see or change another tenant's rows.
  *
  * `current_setting('app.clinic_id', true)` returns NULL when the setting is
- * missing, and `clinic_id = NULL` is never true, so a forgotten setting
- * fails closed (zero rows) instead of open.
+ * missing (or '' once a finished transaction has used it). Neither matches a
+ * clinic id, so a forgotten setting fails closed (zero rows) instead of open.
  *
  * Money is stored in integer cents. Timestamps are timestamptz (UTC).
  */

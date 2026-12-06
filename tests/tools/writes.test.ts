@@ -188,6 +188,14 @@ describe('refund_charge', () => {
     expectOk(await call(db, CALLERS.harMgr, 'refund_charge', { ...ninety, amountCents: 8000, reason: 'Manager approved the rest.' }));
   });
 
+  it('refuses billing above the cap before looking up the charge, so the answer never reveals whether an id exists', async () => {
+    const over = { amountCents: 15000, reason: 'Billed in error.' };
+    for (const chargeId of ['chg_1003', 'chg_2001', 'chg_9999']) {
+      const res = expectError(await call(db, CALLERS.junBill, 'refund_charge', { ...over, chargeId }), 'forbidden');
+      expect(res.message, chargeId).toMatch(/manager/i);
+    }
+  });
+
   it('counts refunds by anyone toward the billing cap on that charge', async () => {
     const base = { chargeId: 'chg_3002', reason: 'Evaluation billed twice.' };
     expectOk(await call(db, CALLERS.harMgr, 'refund_charge', { ...base, amountCents: 3000 }));

@@ -64,7 +64,11 @@ export const PERMISSIONS: Readonly<Record<ToolName, readonly Role[]>> = {
   refund_charge: ['billing', 'manager'],
 };
 
-/** Billing can refund up to this much per refund; above it needs a manager. */
+/**
+ * Billing's refund limit, enforced twice in refund_charge: no single refund
+ * above it, and no more than this in total per charge, counting earlier
+ * refunds by anyone. Above either needs a manager.
+ */
 export const BILLING_REFUND_CAP_CENTS = 10_000;
 
 /** Every visit is 30 minutes in this fictional clinic. */

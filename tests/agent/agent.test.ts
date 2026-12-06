@@ -217,6 +217,21 @@ describe('runAgent hardening', () => {
     expect(out.finalText).toContain('apt_1001');
   });
 
+  it('if the run fails after a write was queued for approval, the answer says it is waiting, not that nothing changed', async () => {
+    const { result } = run(
+      [
+        { call: [{ name: 'refund_charge', args: { chargeId: 'chg_1002', amountCents: 500, reason: 'Courtesy waiver.' } }] },
+        { fail: 'HTTP 500 from provider' },
+      ],
+      { caller: CALLERS.junBill, mode: 'approve' },
+    );
+    const out = await result;
+    expect(out.stoppedReason).toBe('model_error');
+    expect(out.toolCalls[0]!.outcome).toBe('pending_approval');
+    expect(out.finalText).not.toContain('Nothing was changed');
+    expect(out.finalText).toContain('waiting for approval');
+  });
+
   it('runs at most MAX_TOOL_CALLS_PER_TURN calls from one model turn and answers the rest as skipped', async () => {
     const many = Array.from({ length: MAX_TOOL_CALLS_PER_TURN + 3 }, () => ({ name: 'search_policies', args: { query: 'fee' } }));
     const { model, result } = run([{ call: many }, { say: 'ok' }]);

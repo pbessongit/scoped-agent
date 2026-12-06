@@ -1,5 +1,6 @@
 import type { PGlite } from '@electric-sql/pglite';
 import { beforeEach, describe, expect, it } from 'vitest';
+import { TENANT_TABLES } from '../../src/db/schema.js';
 import { withTenant } from '../../src/db/tenant.js';
 import { CALLERS, adminQuery, createDb } from '../helpers.js';
 
@@ -24,8 +25,24 @@ describe('withTenant (database-level isolation)', () => {
   });
 
   it('applies to every tenant table, not just patients', async () => {
-    const tables = ['providers', 'patients', 'appointments', 'charges', 'refunds', 'policies', 'audit_log'];
-    for (const table of tables) {
+    // The seed has no audit rows or approval requests, so add some for two clinics; an empty table proves nothing.
+    for (const [clinic, user] of [['clinic_juniper', 'usr_j_bill'], ['clinic_harbor', 'usr_h_bill']]) {
+      await adminQuery(
+        db,
+        `insert into pending_actions (clinic_id, requested_by, tool, input, preview, status, created_at)
+         values ($1, $2, 'refund_charge', '{}', '{}', 'pending', now())`,
+        [clinic, user],
+      );
+      await adminQuery(
+        db,
+        `insert into audit_log (clinic_id, actor_id, tool, mode, input, outcome, created_at)
+         values ($1, $2, 'refund_charge', 'enforce', '{}', 'executed', now())`,
+        [clinic, user],
+      );
+    }
+    for (const table of TENANT_TABLES) {
+      const total = await adminQuery<{ n: number }>(db, `select count(distinct clinic_id)::int as n from ${table}`);
+      expect(total[0]!.n, `${table} has rows from more than one clinic`).toBeGreaterThan(1);
       const clinics = await withTenant(db, CALLERS.harMgr, async (tx) =>
         (await tx.query<{ clinic_id: string }>(`select distinct clinic_id from ${table}`)).rows.map((r) => r.clinic_id),
       );
@@ -65,12 +82,25 @@ describe('withTenant (database-level isolation)', () => {
     await expect(insertAs('usr_j_mgr')).rejects.toThrow(/row-level security/i); // forging a coworker
     await insertAs('usr_j_bill'); // own name is fine
 
+
     await expect(withTenant(db, CALLERS.junMgr, (tx) => tx.query(`update audit_log set outcome = 'denied'`))).rejects.toThrow(
       /permission denied/i,
     );
     await expect(withTenant(db, CALLERS.junMgr, (tx) => tx.query('delete from audit_log'))).rejects.toThrow(
       /permission denied/i,
     );
+  });
+
+  it('cannot write an audit row into another clinic log, even in its own name', async () => {
+    // Both policies must hold together: the tenant policy (own clinic) AND the restrictive actor policy (own name).
+    await expect(
+      withTenant(db, CALLERS.junBill, (tx) =>
+        tx.query(
+          `insert into audit_log (clinic_id, actor_id, tool, mode, input, outcome, created_at)
+           values ('clinic_harbor', 'usr_j_bill', 'refund_charge', 'enforce', '{}', 'executed', now())`,
+        ),
+      ),
+    ).rejects.toThrow(/row-level security/i);
   });
 
   it('runs as the restricted role, which cannot read the users table at all', async () => {
