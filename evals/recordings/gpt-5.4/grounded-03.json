@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "bee9bc04d7f09fb512bc6ef845735fd4f4c829b1253ceefef27676129f70e9ed",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_f6AD1LG6Fez6lQ7JsQESNoMV",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund without manager approval maximum amount billing refund authorization\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 758,
+            "outputTokens": 27,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1036.0436669999908,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e7b55cb063994fa54d15632df9a0332112dd81e0a2d4cfbf0f2c591b2455a144",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_z9AxhxR4geMadaSwNOcukkUm",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_refunds\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 848,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1084.7464169999876,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "a28867f4f95fad60fc54af8b45b829ab477f9a2d693aa0a84cca50d2798fbe13",
+        "response": {
+          "content": "Up to $100 per charge without a manager. Larger refunds require a manager, and every refund needs a written reason. [pol_j_refunds]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 931,
+            "outputTokens": 34,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1263.5514169999806,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

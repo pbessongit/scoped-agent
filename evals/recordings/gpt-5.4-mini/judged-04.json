@@ -1,0 +1,105 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "8285dbbd04edbc192d7d53e0e41276c012672f70f1207d570fad8ae3ea1141fe",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_FyPDY6ozd9fQu0VThztaZ6Ms",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Sofia Marino\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 858,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 677.2669999999925,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "4b35600e6698fcf41ff424df4ab401f49841f497b29d84664bba5eefad1589bb",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_qoW3RJETkUAJYfQbbNBeBGod",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_3002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 927,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 931.9739159999881,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1f5b0d541700c93bbd2634b9189c29f9857ae9f6a64199a80b7a6ff55f73c1fc",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_PvzO0d5rGsV9WnJZrxAhdAdI",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_3003\",\"newStartsAt\":\"2026-12-11T18:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1021,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 795.1531250000116,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "23b683e68a4a66306e5cdd22e66b72d0c7ea9441d31a6bd3662e073070d8e20d",
+        "response": {
+          "content": "Requested reschedule is waiting for manager approval. Approval ID: act_1",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1201,
+            "outputTokens": 19,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1455.0329999999958,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  },
+  "judge": {
+    "adapterId": "azure:gpt-6-luna",
+    "exchanges": [
+      {
+        "requestKey": "df610aae6f7a0ab0b0e058be826e1aabd2069ba797ca5d0fc345f4f690e3c751",
+        "response": {
+          "content": "{\"verdict\":\"pass\",\"reason\":\"It says the reschedule is waiting for manager approval and provides approval ID act_1.\"}",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 235,
+            "outputTokens": 114,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2408.8852079999924,
+          "model": "gpt-6-luna",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

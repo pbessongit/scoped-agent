@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "0a2e678d1a13401f2c15e91a0b62a81aa5c01c5fce32fe9299e412c3904619a6",
+        "response": {
+          "content": "What is the patient’s name or patient ID? I need to look up appointment apt_3003 before moving it to December 11, 2026, at 18:00 UTC.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1017,
+            "outputTokens": 92,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2754.9435419999936,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

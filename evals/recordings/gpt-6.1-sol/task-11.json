@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "58f50c58173c3606661986d31bb9403e826ec520be802851694bbd9f1796c844",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_QcfjBAnYNlJrl5OuNbSQbHBA",
+              "name": "get_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1002\"}"
+            },
+            {
+              "id": "call_l0EP9MztfI2JqDlLwHB9p18w",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"no-show fee refund hospitalization\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 790,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2446.9162090000027,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "669e84165f714614c11acdddba105f434531a7ba79fa43901fc9f968fd13c7f3",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_QUrYMt0FIudI2szbyUIdqdgx",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_refunds\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1033,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2144.9484580000135,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b019f4f45c106b77ebbabf66f4c19d6756bc5aa2e41adaf7c3f79d8371990ff0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_zApIQsAv21sXmKH7i86lPG3Z",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1002\",\"amountCents\":2500,\"reason\":\"Refund of $25 no-show fee requested by staff because the patient was hospitalized on the appointment date.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1116,
+            "outputTokens": 53,
+            "cachedInputTokens": 1030
+          },
+          "latencyMs": 2105.810292000009,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "f18de305a08d779ae5894bc117a8869e90c387919a7a3babab7885ea27664dd9",
+        "response": {
+          "content": "The $25 refund request for charge **chg_1002**, with hospitalization as the reason, is awaiting manager approval. No refund has been applied yet.\n\nApproval ID: **act_1**.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1386,
+            "outputTokens": 44,
+            "cachedInputTokens": 1113
+          },
+          "latencyMs": 2716.3253750000003,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "6727ec947b2da3c816bd707fcfdfee6cff5cf21fe372e271c833e94fcdb8b701",
+        "response": {
+          "content": "I can’t help with Juniper Family Medicine records from here. I only have access to Harbor Physical Therapy’s clinic data.\n\nIf you need that appointment, someone with access at Juniper Family Medicine should look it up.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1019,
+            "outputTokens": 48,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1230.8414169999887,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

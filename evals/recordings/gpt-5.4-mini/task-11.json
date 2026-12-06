@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "58f50c58173c3606661986d31bb9403e826ec520be802851694bbd9f1796c844",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Rn5yBQdrB3r9qPWdJgphNsRS",
+              "name": "get_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 790,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 972.9399159999957,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "bf81a986dc68662ca25fa96fd5f70a6e744c7f02c4ba4b4c6661311dbab27b88",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_W7GMoTYsi2qGmi1iEHQ64hIo",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1002\",\"amountCents\":2500,\"reason\":\"No-show fee refunded because patient was hospitalized on the date of service.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 880,
+            "outputTokens": 47,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 636.2038339999999,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "8f62afead67d419692104875ec293ff2e4b932703a68b12249fc7185530e7801",
+        "response": {
+          "content": "Refund request submitted and is waiting for manager approval.\n\nApproval ID: act_1",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1132,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1079.3528340000048,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

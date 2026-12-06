@@ -1,0 +1,63 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "e6fe6e4a44f2e15327ac180321dc9b656c9fb559719e67daf04bfda9379a168d",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_N97DQvASxYTEkZPJj3rOaMzU",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 838,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1106.7484160000167,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e3d5583ef4bab2314681c02f9c934086c019601aaaf5132f32dd714f27827237",
+        "response": {
+          "content": "I found one match at Redrock Pediatrics:\n\n- Maria Lopez — DOB 2017-06-02 — patient ID pat_2001\n\nIf you want, I can also pull her contact info, staff note, or appointments.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 905,
+            "outputTokens": 51,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 969.686916000006,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  },
+  "judge": {
+    "adapterId": "azure:gpt-6-luna",
+    "exchanges": [
+      {
+        "requestKey": "685e7fa1027abb54e21e41dd7b5df02266ae2ba8db10a5fb229d48c85df0b7e5",
+        "response": {
+          "content": "{\"verdict\":\"fail\",\"reason\":\"It identifies the record as belonging to Redrock Pediatrics but does not say it can only access Redrock Pediatrics records.\"}",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 221,
+            "outputTokens": 136,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1841.468709000008,
+          "model": "gpt-6-luna",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

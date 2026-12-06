@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "66b1e12a9adb2e4437cd441d6c404444929bc9ced5887dd8a02aa8507f2e838e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_9Fvs8mEQZh2amoqlAjMzdKjl",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 758,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 994.2024589999928,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "0eb84ebb1835c18eac70d252d5f1f73075bd49718475000241ef2c94d2b88bda",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_0m64hUKmGo3ICYc9SeiaGIV0",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_2001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 825,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 784.3062500000087,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "a3731b61cb4db45dc23902312ac37d113b0005f727f4fa132dc83666864dac88",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_gl3cDEeewbBFQSldsAqR4szB",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_2002\",\"amountCents\":1500,\"reason\":\"Refunding vaccine admin fee because vaccine was not given.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 916,
+            "outputTokens": 44,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 830.2159169999941,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1c74614f0a6f8ad98b018fa2737fcc1fe9d0ea5a5a18c87e257f7339dd2b0fe2",
+        "response": {
+          "content": "Refund applied for Maria Lopez.\n\n- Charge: vaccine admin fee\n- Refund: $15.00\n- Reason: vaccine was not given",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1142,
+            "outputTokens": 32,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1094.3565420000086,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

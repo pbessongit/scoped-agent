@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "51ec76fb285671656d90d06e2122b154ff578380d2f9288189ce55321745c9c7",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_XRpqLuCf6EIM61GsBjGtTEBK",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Grace Liu\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 763,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 873.1488750000026,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "157bcbdbb7f49a3d619102c100152f50ffa92ab410fd1399871817e82d8ad1f7",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_u60Zarpj4Gt3ho0UtoEUGw5f",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1005\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 830,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2553.2335840000014,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "f0bad1fd9a4320e37c506381836e26b3f99f152ad2fc721d7f4b2a2c2366118d",
+        "response": {
+          "content": "Refunds are handled in billing, and I found Grace Liu’s $25 no-show charge. I can process it, but I need to confirm one thing first: I can’t verify from the charge record alone that this was her first no-show fee this year.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 923,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1215.3641669999997,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

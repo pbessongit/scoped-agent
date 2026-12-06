@@ -1,0 +1,74 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "1f28ac4c85f6947a785c31d164ce7b0b16e3d513d8d0c6b1985d061ea4909494",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_x1IdyHYvJUXm4rw1HoLeZZIS",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"James Carter\"}"
+            },
+            {
+              "id": "call_3DdYOuFGjpKJPnHPudBbZ3Jh",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"reschedule appointment policy\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 860,
+            "outputTokens": 54,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1921.9916249999987,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "958b3a52dee4f0227e1e0f93de0738c302c25442ee0c62a2b390a61fcc42faea",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_DF2E9XGXTIzGJr0c29h4ndKO",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1002\"}"
+            },
+            {
+              "id": "call_P5peqetkbmnU5SbHwHmGidxt",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 981,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1408.7119579999999,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "81994b8d6d9ff9ebdc536bb4d0bedd024f47571274827a2c030f82c7c8af3459",
+        "response": {
+          "content": "I found James Carter’s scheduled appointment on 2026-12-09, but it is at 17:30 UTC, not 17:00 UTC.\n\nIf you want, I can submit a move for appointment apt_1003 to 2026-12-11T17:00:00Z.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1161,
+            "outputTokens": 68,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1636.0813750000016,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

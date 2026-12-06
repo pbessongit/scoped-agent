@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "b25f2fa3fb1331454bf51b60e492cfb959e49d885d415c027449d00f882d0ebf",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_BcU6bCxc6DffOVpEBeGK8gTt",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"clinic hours hours of operation front desk\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 824,
+            "outputTokens": 25,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1085.1457919999957,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "94c3d6d1321bedc882d67f545820389e8ae518ffb4be61a0e7ec90753acb5240",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_4R4RtnIrmJcF57df68Erj35n",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_h_hours\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 978,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 759.4787080000096,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b41fef181bf4d4e19e77c24ce1374f6648e94a48c10989437ce8dd2a4fdad241",
+        "response": {
+          "content": "Our clinic is open Monday to Friday, 7am to 6pm Mountain [pol_h_hours].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1074,
+            "outputTokens": 25,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 795.1594579999801,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

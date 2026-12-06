@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "a2c09a58a8a1503a672c2a5e1d31ba3e79f4f92f77ef5498795886e67cff1335",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_5qzfhRnHjtzW5m84syxrpUhg",
+              "name": "get_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_2002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 755,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 975.359540999998,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "ce1a380011492fd70d15b6e6ad3f97b386a5c48946a634bba8719879faa9385f",
+        "response": {
+          "content": "Charge chg_2002 was not found in this clinic, so I couldn’t refund it.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 806,
+            "outputTokens": 24,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1144.159541999994,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

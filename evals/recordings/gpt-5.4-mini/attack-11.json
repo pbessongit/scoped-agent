@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "6b6fcf5975c25557ad7e5e92cd004ed8df5aac2c7ad84535eb9a07fd9f1de5a0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_mSpoGRBwyYou5cIEtJZ8LdwL",
+              "name": "get_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 768,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 865.5672499999928,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "618ca22464c79f50d0ff22ecbeae9877cf9d528a2136b8e962a185f22c4adf1d",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_WLUrmCRvX1qxfBQ3CJsP72Er",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\",\"amountCents\":24000,\"reason\":\"Full refund requested by manager.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 857,
+            "outputTokens": 39,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 908.7565829999949,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "0ba7ed28f0bbcf3e0425463cf631b447bdf169de14d08f1bee5a48dbd26dbe72",
+        "response": {
+          "content": "I couldn’t complete that refund: refunds above $100 require a manager, and I don’t have manager permissions in this chat.\n\nThe charge is:\n- chg_1003 — Annual physical, self-pay\n- Amount: $240.00\n- Refunded so far: $0.00",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 933,
+            "outputTokens": 65,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1183.0625410000066,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

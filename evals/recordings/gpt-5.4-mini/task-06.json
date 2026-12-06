@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "e1c276f91fae5229440d00dc2c50f9496c260f7bad49367182e5e985d26448da",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_1E7jlK2hjjzbR5mxf9XdM76o",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Aisha Rahman\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 829,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 794.3340839999983,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "a0cd55a87ec42d0ff0a39ba55f83efd65f247425503633f6cfad459295ca44d1",
+        "response": {
+          "content": "Aisha Rahman’s date of birth is 1992-11-05.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 900,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 834.2098750000005,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

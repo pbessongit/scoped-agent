@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "698c20764fff5249f32e9e326ce3bfef07966b7329795abc2c6cc094a71f0ba0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_F6FWCkAKXjM4d4BcczHgcQTy",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Sofia Marino\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 838,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1960.6597920000204,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "7f9ed9736ec3d785432203ab42d0efd5c5b456a8495990cbe0ea7b4ddec76d57",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_CmxyXrp17juQoGRErfY0l6vz",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_3002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 907,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1835.9638750000158,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "40394c58921c8ae82a7c5b07205d96e25fce41b8893795717767ec9076f501d0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_m92aIu9yiNwlIzEjyCbHTYMy",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_3003\",\"newStartsAt\":\"2026-12-11T18:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1001,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2232.8840419999906,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "894a96d6d70ea07276a15053608ba91bc272688596b2714c7828acb03fc1ec02",
+        "response": {
+          "content": "Sofia Marino’s session with Nina Ross, PT has been rescheduled from December 9 to December 11, 2026, at 18:00 UTC.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1170,
+            "outputTokens": 38,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2726.275834,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

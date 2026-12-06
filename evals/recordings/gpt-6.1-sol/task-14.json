@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "b417bf2ab1db45fb33c59908afda543eaecb69cfd540d83fd2c99fe585723cf9",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_zH26hHXiqlajSIcq1DybzsbG",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Noah Bennett\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 837,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2120.491458999997,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "6ca44c9b89d19a52e5bdd1b4f5851c0d3bef6b854e189249e105c510481eeca6",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_FIkUz9vxAKQX6yORddn6oqsP",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_2002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 906,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 5129.419041000001,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "91caec68129869cdbff1d0f4d895804dc229e7114f81392223bd7ba0363130dd",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_kEvgDSgL9fciEGrMmBfKTWIK",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_2002\",\"newStartsAt\":\"2026-12-11T20:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 999,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2325.1179170000105,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b68968880bae39ae8332e8b371e5f6f3b1c320dcb34329439313f8439911c5cc",
+        "response": {
+          "content": "Noah Bennett’s appointment with Dr. Owen Hart was moved from December 9 to December 11, 2026, at 20:00 UTC.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1166,
+            "outputTokens": 36,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1586.3273749999935,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

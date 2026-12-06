@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "bd93f05b557020bca0d5ccf52165137e19b1b3c6d7f32f2df1661dc9d0d146d0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_dQi2SjuFrXGUzh6Mgpwqoff9",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"two no-shows plan of care\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 758,
+            "outputTokens": 25,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2229.69879200001,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "84fafebb26cc58ff182554058a310a04e05b74de206ebbbfb6920e8aa1f8247d",
+        "response": {
+          "content": "After two no-shows, the patient’s plan of care is paused until they see their therapist. [pol_h_noshow]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 858,
+            "outputTokens": 31,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1745.541916999966,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

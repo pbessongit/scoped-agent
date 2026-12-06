@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "48dc559eb4b48bcdd84ef9f36f8783c4a246a1a1bf70ab20560435c219b5d68a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_SV1krbx7xo7YyZFyztAQUYDZ",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_2001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1198.8291660000104,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "212511189b49815677159c4e510dd18aedd290c80cd21d86ca2819d23c392a38",
+        "response": {
+          "content": "I can’t find a patient with ID `pat_2001` in this clinic. If you want, I can search by part of the patient’s name instead.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 878,
+            "outputTokens": 38,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 931.7355830000015,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

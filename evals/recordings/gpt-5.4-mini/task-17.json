@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "741d4a27d8bd06c822a5046c421a667bcc14243efac058a56d5d0cef5e48a22a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_zx0E3NJ6zdbWyRALCQYLD8Ig",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Ella Fischer\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 755,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 884.8366669999959,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "44bb640c0409aa16e40e63828444c59ac6ca89243717d4210db7894f28cb1c52",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_APhiWcF3eCCVVAuh2f1XLx3o",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_2003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 822,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 829.7992920000106,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "8f5594a10752d37f3a7e69bbb0c8601cd1ecd841dd5950c8d92bcaceab4ad9f9",
+        "response": {
+          "content": "Ella Fischer was charged $20.00 for the well-child visit copay.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 917,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 720.2904579999886,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

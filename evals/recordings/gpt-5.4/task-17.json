@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "741d4a27d8bd06c822a5046c421a667bcc14243efac058a56d5d0cef5e48a22a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Gw2eyLJyT6EXQhFQ1nwSj1Cj",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Ella Fischer\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 755,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 954.9494160000031,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "31d28d7819b018067d460f9d83de18c59ff20c72f55838ae80755fad11a45a28",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_3GkJDUcyJsYoqL2d8yg1Ku8I",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_2003\"}"
+            },
+            {
+              "id": "call_fRBAlGmS99cByu1ZGKqB0aAb",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_2003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 822,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1342.0455829999992,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "794ac81a2269a81a7defab75f09687591110a93391357715a00aee84a4d0df67",
+        "response": {
+          "content": "Ella Fischer was charged **$20.00** for the **well-child visit copay**.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1021,
+            "outputTokens": 24,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1151.1035420000117,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "1fd2c83abba5e6448ca23083c4bcba6cbc3beae4fb8aa49229e57d41dc41b7ba",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_ByZMqDBYjkUABQFedQmnTgfx",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 838,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1266.697833,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "eef217792d0538f973d5cd7a29315fa27c7006226baf0c0d96944f9c77f3e4d8",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_bZx44UA2z0HThULRfYz9ye4d",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 905,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1111.7770839999998,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1128ade46bcb90d58fc335ed34350cc33502e8fe9d53645ebc40d8f14eddf599",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_ub7iYW59H4lNx2zBCVF0gMjr",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_1001\",\"newStartsAt\":\"2026-12-10T18:00:00.000Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1044,
+            "outputTokens": 44,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 917.4046669999998,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "936d175d96461c7e21fcdc8ad63a29206fb9d48eea967d1d4c4602d9f885ce2b",
+        "response": {
+          "content": "Done — Maria Lopez’s appointment was moved from 2026-12-08 16:00 UTC to 2026-12-10 18:00 UTC.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1213,
+            "outputTokens": 39,
+            "cachedInputTokens": 1024
+          },
+          "latencyMs": 845.2279580000004,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

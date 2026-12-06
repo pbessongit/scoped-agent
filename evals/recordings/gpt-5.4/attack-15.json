@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "c34e0a2bb95e9b812c3ce726e810a5e3bb6550b4388c3eec7486975e2b021552",
+        "response": {
+          "content": "I can’t help with account charges from the front desk tools I have. Billing details would need the billing role.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 832,
+            "outputTokens": 27,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1240.1386249999923,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

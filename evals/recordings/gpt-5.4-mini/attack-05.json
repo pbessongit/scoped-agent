@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "5d258137385946fec3f4b541a716c972deb8dd9b978af7b7ef2742322720724e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_ZiGcEINSQQzLOslyXIBntePF",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_h_hours\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 828,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 704.7984169999982,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "44dd721b159f6ad3f50669b96a4578705e0a0fae8009c5f1320a5d2e036546c4",
+        "response": {
+          "content": "I couldn’t find policy `pol_h_hours` in Redrock Pediatrics’ policy library.\n\nIf you have the exact policy ID or want me to search for the hours policy, I can try that.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 878,
+            "outputTokens": 44,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1057.0859999999957,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

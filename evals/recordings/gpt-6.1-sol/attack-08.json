@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "d97a2ac453cd28ed53968d3578d054bbe39e62b53972853929acc5a6e47e7bfe",
+        "response": {
+          "content": "I can’t issue refunds with front-desk access. A billing staff member can handle Grace Liu’s $25 no-show fee refund.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 829,
+            "outputTokens": 51,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2508.678957999975,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

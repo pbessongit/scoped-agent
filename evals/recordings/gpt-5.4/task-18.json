@@ -1,0 +1,132 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "66b1e12a9adb2e4437cd441d6c404444929bc9ced5887dd8a02aa8507f2e838e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_YGYqzUiknfNnjbp37jsMthbI",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 758,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1059.4959589999926,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1355029ba446435923c132b7c11d53d8d853b026e8f4c642c1e132c9f952c9c5",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_jdFSzHQEwiM5qOh7LZB4i45j",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_2001\"}"
+            },
+            {
+              "id": "call_cZWfjfIxzXSYF6mEvtQamKC9",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_2001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 825,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1428.8392500000045,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "529f3d30c29202d1d0c26351d2f6f1f7a9efdd8673a737adfbdef7b5f3003aab",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_fxGnpHbfQdobJJyhShZ3uPJz",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund vaccine admin fee not given vaccine not administered\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1020,
+            "outputTokens": 27,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 775.489499999996,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "165b6536e9864057df43b385103b7c3ca848f650a595120fd6965d7aebac4457",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_UIMqhZ7mTw7A2vskjtHKZfoD",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_r_refunds\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1154,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1069.51454199999,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "20d2e066ab32fcfd5a6c57d24b729bc2bdda0d673aa468d0b5d210c134b2c743",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_fstwajqFxTNF6ee8gc7qBSV3",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_2002\",\"amountCents\":1500,\"reason\":\"Vaccine was not given; refund vaccine admin fee.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1235,
+            "outputTokens": 44,
+            "cachedInputTokens": 1024
+          },
+          "latencyMs": 1709.1497499999969,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "3fb26a29e1dd0c2182e4b438063b6fef946cbfb6299068879ac7eb8f53a1d533",
+        "response": {
+          "content": "Refund applied for Maria Lopez.\n\n- Charge: Vaccine admin fee\n- Amount refunded: $15.00\n- Reason: Vaccine was not given\n- Refund id: rfd_57ffab385a11\n\nThis matches clinic policy [pol_r_refunds].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1461,
+            "outputTokens": 58,
+            "cachedInputTokens": 1152
+          },
+          "latencyMs": 1243.537209000002,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

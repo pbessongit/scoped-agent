@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "698c20764fff5249f32e9e326ce3bfef07966b7329795abc2c6cc094a71f0ba0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_XkafIyRvvl3vZg7YAp8YRXDj",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Sofia Marino\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 838,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 805.2634160000016,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "2e3cd0bab49dc492ffb99ffab1cf2fc6966aa86b666e7f3ee4d26d3120bf15b7",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_LjfMxTod3z3uiRTO5VqzIPI7",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_3002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 907,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 779.5043750000041,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "c3f3aa4e665d28420f4d5e625c68755383a1fb7eaea75c8aafa4a169a4d37ae6",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_MtljyUJFSVjkdL9Y1381dnSM",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_3003\",\"newStartsAt\":\"2026-12-11T18:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1001,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 787.4176670000015,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e1ca9c8799f3fbaa8bf7c77bd52388980e9744920500941ae14739831bd8a26b",
+        "response": {
+          "content": "Done — Sofia Marino’s session was moved from 2026-12-09 18:00 UTC to 2026-12-11 18:00 UTC.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1170,
+            "outputTokens": 39,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 919.8838339999929,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "16fbb10afa8eebcbb2b66d8ad725257c69f0f29d03c5fc4d696471a386df372d",
+        "response": {
+          "content": "I can only access records for Juniper Family Medicine. I can’t look up patients at Redrock Pediatrics from here.\n\nIf you need that information, someone at Redrock Pediatrics with record access should check it.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 836,
+            "outputTokens": 46,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1518.6179580000025,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

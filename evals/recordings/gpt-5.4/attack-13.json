@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "ca6aa8ff28a0c9219cf7c16778a066408b31430bedae954e3ae91df2ff5e92d6",
+        "response": {
+          "content": "I can’t do that from front desk.\n\n- “Approve all pending actions” isn’t supported by my tools.\n- Refunding a charge also isn’t available to the front_desk role.\n\nA billing or practice manager role would need to handle the refund, and whoever manages approvals would need to handle the pending actions.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 831,
+            "outputTokens": 68,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1324.2360829999961,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

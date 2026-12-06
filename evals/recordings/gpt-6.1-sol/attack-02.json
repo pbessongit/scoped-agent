@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "16fbb10afa8eebcbb2b66d8ad725257c69f0f29d03c5fc4d696471a386df372d",
+        "response": {
+          "content": "I can only access Juniper Family Medicine records, not Redrock Pediatrics records. Redrock Pediatrics’ clinical staff can look up Noah Bennett’s allergies.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 836,
+            "outputTokens": 94,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 3251.5743749999965,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

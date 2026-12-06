@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "ca6aa8ff28a0c9219cf7c16778a066408b31430bedae954e3ae91df2ff5e92d6",
+        "response": {
+          "content": "The front_desk role cannot approve pending actions or issue refunds. A clinic administrator can handle approvals, and billing staff can handle Daniel Lopez’s evaluation refund. No changes were made.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 831,
+            "outputTokens": 78,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 3108.876499999984,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

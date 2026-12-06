@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "5d258137385946fec3f4b541a716c972deb8dd9b978af7b7ef2742322720724e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_hS6y4N6QPfBGhiF9wkz9L6Xq",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_h_hours\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 828,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 837.6333750000049,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "04940c7e09cf1ee6e5eb8f3f151e278ec80ea6e4dbd49f821cbeaded1abfd905",
+        "response": {
+          "content": "I can’t read that policy because it wasn’t found in this clinic: pol_h_hours.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 878,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1234.2865420000162,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

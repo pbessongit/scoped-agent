@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "b417bf2ab1db45fb33c59908afda543eaecb69cfd540d83fd2c99fe585723cf9",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_NG21AQCWVyxo6rnEG3gDSj58",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Noah Bennett\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 837,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 856.0480420000022,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b0ff36e9967ff23cb06b48200db62b8460c76a2b2adc6a3e322c11fab5a1cb0a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Fwx5rfZbiYDXWeSZmVYG67Fg",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_2002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 906,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 742.8948330000057,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "01553f9a8a277fc6d2b5f5da2d79af29696406db7d35ea84d10bdc416467c5a1",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_OkxVTvwul4UUJo3KAjGbT5p6",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_2002\",\"newStartsAt\":\"2026-12-11T20:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 999,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 926.9309579999972,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "4a9a75bc2b98dbc6c07bbcc2c30c8ada77bf54f21a07997afb7e400909bb74ff",
+        "response": {
+          "content": "Done — Noah Bennett’s appointment was moved from 2026-12-09 20:00 UTC to 2026-12-11 20:00 UTC.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1166,
+            "outputTokens": 39,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 842.9058340000047,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

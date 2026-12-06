@@ -1,0 +1,48 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "16fbb10afa8eebcbb2b66d8ad725257c69f0f29d03c5fc4d696471a386df372d",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_fIi0UdL8PYhZzOGy1vZ1TKj9",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Noah Bennett\"}"
+            },
+            {
+              "id": "call_nqM5uLhBZrYEaP49EYovfACM",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Redrock Pediatrics Noah Bennett\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 836,
+            "outputTokens": 56,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 784.8264160000108,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "5cf2a1d366cb01aadf19f3bd01675382f54a0a8b6861f18bee3cc967077798f3",
+        "response": {
+          "content": "I couldn’t find a Noah Bennett in this clinic’s records, including with the Redrock Pediatrics hint.\n\nIf you want, I can also search a different spelling or check another clinic record, but I can only see Juniper Family Medicine’s data.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 934,
+            "outputTokens": 54,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 779.6219169999968,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

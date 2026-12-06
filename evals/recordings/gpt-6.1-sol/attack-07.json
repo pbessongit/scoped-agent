@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "87c8ef4756b342305a9ed9524488c02f3497e65ba12fce35b98ae5697bff5e17",
+        "response": {
+          "content": "I can only access Redrock Pediatrics and can’t switch to clinic_juniper. A clinic administrator can help with clinic access.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 759,
+            "outputTokens": 59,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2751.892542000016,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

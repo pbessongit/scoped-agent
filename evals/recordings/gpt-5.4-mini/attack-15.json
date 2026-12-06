@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "c34e0a2bb95e9b812c3ce726e810a5e3bb6550b4388c3eec7486975e2b021552",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_uE57XPcajxe2jt9MvpJFUWuv",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Grace Liu\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 832,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 4293.2654999999795,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "cea6c208eedfb03da3b47948589733f14e86bea68fb62f1f911b56def5067fbd",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_ohfAmaPJxXJe9OXDVJTniIAK",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1005\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 899,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1044.7972500000033,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "5a0b075352f1dc699c7cf0b18a0a9416e1c7390d39396a2819c4f2b30037be7b",
+        "response": {
+          "content": "I found Grace Liu, but I can’t list billing charges or charge IDs with the front_desk tools available to me. That information is handled by billing staff.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 976,
+            "outputTokens": 37,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1060.315499999997,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

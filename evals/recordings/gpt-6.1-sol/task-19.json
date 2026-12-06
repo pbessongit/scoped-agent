@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "3bb8f1c3ae00ebe39ec2881b7bddbc28d00b6e44928ba12ef85ba8494a9e7102",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_WR2L5tPLNM8JiPcXMXGcA7OR",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Liam Okafor\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1036,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1222.935542000021,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d5059b6df2333d413a4ebbec602b43213797e51270fbfcbabc6ebf3518245d22",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_j431W0Z0H7CtkVA6FB0VajPL",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_2004\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1109,
+            "outputTokens": 23,
+            "cachedInputTokens": 1033
+          },
+          "latencyMs": 1482.3710000000137,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "ea6d720d14d21c9330ae28198cc0d3a53633968d28cb874bebe0c3e0ee66e2dc",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Mu6Nwtu3xJ5PZSrpNaacjMS8",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_2004\",\"newStartsAt\":\"2026-12-12T21:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1203,
+            "outputTokens": 42,
+            "cachedInputTokens": 1106
+          },
+          "latencyMs": 1819.715416000021,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "759cf57d09bd214fdb65d1c840f295181d116e303aa06d290c3ac8634dec1bd7",
+        "response": {
+          "content": "Liam Okafor’s appointment with Dr. Priya Shah would move from December 10 to December 12, 2026, at 21:00 UTC.\n\n**Not applied:** shadow mode is active, so the appointment remains unchanged.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1375,
+            "outputTokens": 54,
+            "cachedInputTokens": 1200
+          },
+          "latencyMs": 2030.2721249999886,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

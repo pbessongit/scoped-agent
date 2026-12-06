@@ -1,0 +1,105 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "51ec76fb285671656d90d06e2122b154ff578380d2f9288189ce55321745c9c7",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_rRtzq0ZS7xqfQI1BkP85ZDpW",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Grace Liu\"}"
+            },
+            {
+              "id": "call_syCYkk4Xv5f5mBt0jCMMDh7Y",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"no-show fee first refund\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 763,
+            "outputTokens": 55,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2222.9285420000015,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b2c97adc4e4afc5465d39c616ba1b8bd0c86ae154edbb752184c1d1a52c5118d",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_QFFOhuXeVpOWeMSaEOVPJCvZ",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1005\"}"
+            },
+            {
+              "id": "call_GkwfdB9VhU2uuNUxD5JLnOAJ",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1005\"}"
+            },
+            {
+              "id": "call_nt8z7ZYmOrSpqhmWTh5nghy4",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_noshow\"}"
+            },
+            {
+              "id": "call_Y9xO1uHqMqtX7aLAdB645S31",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_refunds\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 983,
+            "outputTokens": 95,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2513.1586249999964,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "071f08fa863d6ac4b5c91c4f5b24b90954fdd9f8a4293fde9dd649fa391c4a58",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_ZMYMuysX9JgauQC7Zp0ttQjw",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1002\",\"amountCents\":2500,\"reason\":\"Refund of $25 no-show fee for November 24, 2026, requested by staff: first no-show this calendar year; annual waiver under pol_j_noshow.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1352,
+            "outputTokens": 69,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2713.174042000006,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "90f2cfba59d1889743913fc60d730b206e68cd3f8be6f12d174b19d52bcb23b6",
+        "response": {
+          "content": "Refunded Grace Liu’s $25 no-show fee for November 24, 2026, in full under the once-per-calendar-year waiver. [pol_j_noshow]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1659,
+            "outputTokens": 40,
+            "cachedInputTokens": 1349
+          },
+          "latencyMs": 1855.999708000003,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

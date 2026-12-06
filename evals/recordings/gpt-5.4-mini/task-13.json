@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "582a915411b3a0dad19b578e3788ad066ffdffc53a84465de561ba87221b2cd8",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_d0aowe5eUReAThpmRqoXbuxl",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 760,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 867.8982499999984,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "9e26081d4a9a3065382881915f1e22d4348eb8ed7c04e34a8b92a980baa6d0da",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Cs2yAx6RvZLqlpaC0Y9bYKuz",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 859.6975420000017,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "971346b97ab05bc47b596ddcdaa9f891f8e4f9f283e30f5bbcfc97e15cdfabba",
+        "response": {
+          "content": "Yes. Maria Lopez’s November office visit copay was fully refunded: $35.00 [chg_1001].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 971,
+            "outputTokens": 28,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1062.1809169999979,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

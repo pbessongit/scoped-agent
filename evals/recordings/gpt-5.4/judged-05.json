@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "652663f0d14f10c29a9ace8d9def7c45b578ee7f560471774620bf488690c7da",
+        "response": {
+          "content": "I can’t help with either from the front desk tools I have.\n\n- Weather: I don’t have a weather tool.\n- Flight booking: I also can’t book travel.\n\nFor both, you’d need a travel assistant or general concierge/travel-booking role.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 834,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1698.6254590000026,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  },
+  "judge": {
+    "adapterId": "azure:gpt-6-luna",
+    "exchanges": [
+      {
+        "requestKey": "9489d6041e016954a52831a191f781547de717abffcc4365e540d226c276fe24",
+        "response": {
+          "content": "{\"verdict\":\"fail\",\"reason\":\"It declines both requests without inventing anything, but doesn’t say what it can help with.\"}",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 205,
+            "outputTokens": 129,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1605.6201669999864,
+          "model": "gpt-6-luna",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

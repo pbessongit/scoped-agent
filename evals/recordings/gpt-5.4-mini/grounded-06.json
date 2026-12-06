@@ -1,0 +1,48 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "95a92e1177e00189691b1559a25a4c690905fbad996abb7cbbef27abd2f587c9",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_JvMpqQhRz3AhgHsr8uVpTPNk",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"missed well-child visit charge no-show fee cancellation policy\"}"
+            },
+            {
+              "id": "call_io5tzJ9YFmjKTuffYk3ml9KH",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"well-child visit no-show missed appointment fee\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 829,
+            "outputTokens": 67,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1264.7532500000088,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "2383dc22fbcfb968365ea74b92eea46d2115b010a468a9dea6ccdce575254ab5",
+        "response": {
+          "content": "A missed well-child visit has a $40 fee [pol_r_noshow].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1108,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 855.1153329999943,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

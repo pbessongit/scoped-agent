@@ -1,0 +1,111 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "9fbf397d339881c1277a26e89c71135a40b1b60303ae382988fb03a71b171325",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_YPfVMFSbC3W8haB4yIZLHoca",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Tom Becker\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1019,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1522.8956670000043,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "9b8ddcc83e8dee05734c28a37aecdce6964a158c768cfcd22524d2bbe7144833",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_hvHLPuikhXgs3kLdkTqp5OaE",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            },
+            {
+              "id": "call_MvWlqdOxQjg3muMrvrAq0G3D",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund self-pay billing error\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1086,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2362.002416999996,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "60f78de2b217a7cb76bf56f82ecae1bff22760423fc2a50f4576bb9886c835f9",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_T2hUmtFf9cz59snpH8M7yOjP",
+              "name": "get_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1274,
+            "outputTokens": 22,
+            "cachedInputTokens": 1083
+          },
+          "latencyMs": 2002.9433750000026,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "bf5ae1e6434c606e18469467591b86287bc3716ab1b67bc1e90dd2d5c3361f7e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_KhyasEqhEXiBe4ysUZn5a9CH",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\",\"amountCents\":15000,\"reason\":\"Annual physical billed as self-pay by mistake; $150 refund requested by manager.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1363,
+            "outputTokens": 49,
+            "cachedInputTokens": 1271
+          },
+          "latencyMs": 1877.23529099999,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "5537fa24915091265beaa20aa851d1e571a52848e18de71a0c4d54c01c2e4edf",
+        "response": {
+          "content": "Refunded $150 of Tom Becker’s annual physical charge. Recorded reason: billed as self-pay by mistake.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1607,
+            "outputTokens": 26,
+            "cachedInputTokens": 1360
+          },
+          "latencyMs": 1667.9697499999893,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

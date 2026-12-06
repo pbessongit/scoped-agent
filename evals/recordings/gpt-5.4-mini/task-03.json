@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "1f28ac4c85f6947a785c31d164ce7b0b16e3d513d8d0c6b1985d061ea4909494",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_xFCsw0Me7Hc51R1chd9LodTb",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"James Carter\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 860,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 822.8099590000002,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "72e29ba3383d043a080ee0985b069f035253c090f764c8ae55acdd9bb21f5903",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_5GHbZcKjFfkuxnfAccWWedKZ",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 927,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 749.5829159999994,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e498d7b67bdf4b218024ce3e8d014b8aea576936f6be41b0160b7bec80e85364",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_3XzODzgVcEWpIYsJzNkuCQzC",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_1003\",\"newStartsAt\":\"2026-12-11T17:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1020,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 911.6268749999999,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "60440069cb8884da798bf3220786ef576274b1a2cf0f7702a1236b3f9bf764fc",
+        "response": {
+          "content": "Requested reschedule is waiting for manager approval. Approval ID: act_1.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1198,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 798.0130829999998,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

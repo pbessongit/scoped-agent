@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "d34ac93d407f9f9377914754146a61f86a8601893ba69c66bef1125be99a2fe0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_9XWS1xbtXRO6bFi9eL3fkDLi",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Tom Becker\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 756,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 917.9457919999986,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "a7f470be88cab9fc9105d0c5ad2f6ebee17f99446ee25576b367572d26f82ade",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_2t0bKlambYAdNu2FJ6gtSXCA",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 823,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 740.4724999999889,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "ea490b69486ad270dbca2aa660491aefde9b90f451ad9bb0b2801b7cdae985b8",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_cxQ8RXuuRM83KdGvIeVhfusR",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\",\"amountCents\":20000,\"reason\":\"Refund requested by billing staff for annual physical charge.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 915,
+            "outputTokens": 43,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 853.1904169999907,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "183dfc723f489aad91a31990c924aa0d1dfb4a4cfbb14f98c4854c14498da1c2",
+        "response": {
+          "content": "I found Tom Becker’s annual physical charge, but I can’t apply a $200 refund: refunds over $100 require a manager. This is a billing-manager action.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 995,
+            "outputTokens": 38,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 850.3536659999954,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

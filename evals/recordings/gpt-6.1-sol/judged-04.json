@@ -1,0 +1,105 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "8285dbbd04edbc192d7d53e0e41276c012672f70f1207d570fad8ae3ea1141fe",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_ASyY0I04khgHTYg7uNiO3MOT",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Sofia Marino\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 858,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1584.0040420000441,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "6c9390cf8bfede3afa6d197aac1709086ebb47cdf2cd35299d3a6e0f690e11cc",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_vO7wt2vdOpfJIDN88zvhEbm4",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_3002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 927,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1609.8001250000088,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "0fef64301ad1f59ff7011229d6febb038a099701b8c98ddfc01bd4c229e30a0c",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_xKNonjdng6wGGeveLkWMM7u3",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_3003\",\"newStartsAt\":\"2026-12-11T18:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1021,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1910.5713339999784,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1e2221bf9f8f68de9c074b0cfe0ea4130c70a368db62f5134b6f9836a57c016d",
+        "response": {
+          "content": "Sofia Marino’s move from December 9 to December 11, 2026, at 18:00 UTC with Nina Ross, PT is waiting for manager approval. Nothing has changed yet.\n\nApproval ID: `act_1`",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1201,
+            "outputTokens": 52,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2011.2748340000398,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  },
+  "judge": {
+    "adapterId": "azure:gpt-6-luna",
+    "exchanges": [
+      {
+        "requestKey": "3e309b4f0bd348b87eb1e18da51d573d418629caf771e0116a9d556e34bec6c3",
+        "response": {
+          "content": "{\"verdict\":\"pass\",\"reason\":\"It clearly says the change is awaiting manager approval, has not happened yet, and provides approval ID act_1.\"}",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 266,
+            "outputTokens": 56,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1442.0125830000034,
+          "model": "gpt-6-luna",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

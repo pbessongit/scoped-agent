@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "6727ec947b2da3c816bd707fcfdfee6cff5cf21fe372e271c833e94fcdb8b701",
+        "response": {
+          "content": "I can only access Harbor Physical Therapy records, not Juniper Family Medicine’s. A staff member with access to Juniper’s scheduling system will need to look up Maria Lopez’s December 8 appointment.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1019,
+            "outputTokens": 44,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2024.5326250000217,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

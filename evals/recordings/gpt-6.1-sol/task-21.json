@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "b50532491e17d3a4bfad94149941bedf5ee676fe6a765800cd3c822e6e85942b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_G64Ms4INcv24jBilIM5HP0qS",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Robert Hayes\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 826,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1453.413499999995,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "8f38b8fb5bc8ec587f7ee8816470fdc2dc6424d0a3e537700f6c0685318df7ef",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_zaqcU2zsv1NuwgP4HEUDMWef",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_3001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 893,
+            "outputTokens": 69,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2944.8333329999878,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d4931f8ead13663320bfd695bbcfbdabb032a8d69369cae2a8bb3fe66db629b2",
+        "response": {
+          "content": "Robert Hayes’s staff note says he is being treated following a left knee replacement.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 975,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1415.8729590000003,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "bd93f05b557020bca0d5ccf52165137e19b1b3c6d7f32f2df1661dc9d0d146d0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_DyKVo76Mh4kX7vMjVZo7HP3T",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"plan of care after two no-shows no-show policy\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 758,
+            "outputTokens": 29,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1057.5422089999774,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e735a8a2373a0eceefc1bff1cdf6ed28d23730580fd964a455e15f0f7bf1141f",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_1OSLMokNS1WEom6QQIbEnLCs",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_h_noshow\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 862,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 907.8782499999797,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b90c1dad10c6061546c7b990f176c9e328bedf36c8567aa2c9e8d3b24fbcb3dc",
+        "response": {
+          "content": "After two no-shows, the patient’s plan of care is paused until they see their therapist. [pol_h_noshow]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 958,
+            "outputTokens": 31,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 714.6807079999999,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

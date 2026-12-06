@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "bee9bc04d7f09fb512bc6ef845735fd4f4c829b1253ceefef27676129f70e9ed",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_jeJG65GsjWPNJmn8bJJulLQS",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund limit manager billing staff maximum without manager\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 758,
+            "outputTokens": 26,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1133.4723330000124,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "4e3cea1f07ff0cd00b652a34bc9cf2a5c8ff4312b7e140aa8f12fe3b1f0a48dd",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_nYqFhckjHYTIdNBMGf5szYqK",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_refunds\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 847,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 761.3682499999995,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e09c069d4a695dec4b9886e91d7ee79e5574548438e05144f567e275002fae0d",
+        "response": {
+          "content": "Billing staff may refund up to **$100 per charge** without a manager. Larger refunds require a manager. Every refund needs a written reason. [pol_j_refunds]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 930,
+            "outputTokens": 39,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 800.7296670000069,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

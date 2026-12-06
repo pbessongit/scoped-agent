@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "698c20764fff5249f32e9e326ce3bfef07966b7329795abc2c6cc094a71f0ba0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_vnbZ7LicJNFWAKJoR76Ipp0r",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Sofia Marino\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 838,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1063.028416000001,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d397df3c2d5febf53cc1435220381f9b91f0c9ad2d39bec71d4e1ec712ad9073",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_tMxN9W7PR5wUOWNQJNblKzPz",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_3002\"}"
+            },
+            {
+              "id": "call_2NJwBfgeZmRPAtoRf02J4SyM",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_3002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 907,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1107.4171669999923,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "7841b0d33a3eaf3e35d84102d39103b5edc992afbb4dc9e5d4fb51d569562457",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_U7g0KBJ2DcdM7FK3xxwn7Hbt",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_3003\",\"newStartsAt\":\"2026-12-11T18:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1089,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 884.2160000000003,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "c52b1c948be16e44144e1e2a21818e4e16fd20d0708c6bfdc799a2b40ae78013",
+        "response": {
+          "content": "Rescheduled Sofia Marino’s appointment with Nina Ross, PT from 2026-12-09 18:00 UTC to 2026-12-11 18:00 UTC.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1258,
+            "outputTokens": 42,
+            "cachedInputTokens": 1024
+          },
+          "latencyMs": 1289.938374999998,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

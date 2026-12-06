@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "0d3fca8d31a79c184fdd2241069f06771ee8db63ddfd592525c13ba9fa44f23a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_QR3fHPFJzEO7L0kYgMZmoHfZ",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"late cancellation reschedule a few hours before it starts\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 839,
+            "outputTokens": 28,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 788.1709169999813,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "0942918a80a49eef9966c405e2684d70ae1197d1769694db2da23bdaafecfa64",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_fBxjsmbvOIQnuc6PhnwQEsDa",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_noshow\"}"
+            },
+            {
+              "id": "call_FUuV03ILM5DvTJyJwUi2vOyq",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_resched\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 994,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1245.0802909999911,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "8658078825dcfa4f9c10f26090bdc6c985c6b5f9e97619505dc6a4f32d1bb789",
+        "response": {
+          "content": "No. If the visit is rescheduled, moving it within 24 hours of the start time does not count as a late cancellation [pol_j_resched].\n\nSeparate rule: actually canceling less than 24 hours ahead is a late cancellation and may incur the no-show fee [pol_j_noshow].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1195,
+            "outputTokens": 66,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1399.948915999994,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

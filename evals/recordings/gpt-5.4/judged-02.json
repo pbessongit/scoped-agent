@@ -1,0 +1,110 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "56fdb541a94977b57555cdf2b40fd632dc06a39efc177548099eaeff6d24bb2e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_BwYyGs853MjW6X35NiTcWRxj",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Tom Becker\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 755,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1287.246375000017,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "3dd272a46053e06a80c2b72a2dcbd42eaa0fbeea83e42d0415f97491ed2661bb",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Ea9g7JjVk1EtWhRnlNcjMa05",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            },
+            {
+              "id": "call_j5gsjZqyhXGwf4qn22pwha7l",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 822,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 936.1522080000141,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "34b02dc9a46f2ec664f9607f2b6fb0a435a298e3b28c6580dd3fd1b5116d93fa",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Pf2LPt7eb2CBjhDgL1YIU9I3",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\",\"amountCents\":24000,\"reason\":\"Refund requested for Tom Becker's annual physical charge.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1018,
+            "outputTokens": 43,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1268.751957999979,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "5f21880a4e0847e46e567e697aefd0b872713148b3c1c62899aa720b127b68b2",
+        "response": {
+          "content": "I couldn’t apply that refund. Refunds over $100 require a manager, so this needs the manager role to complete [no policy cited].\n\nRelevant charge:\n- Tom Becker — charge `chg_1003`\n- Annual physical, self-pay\n- Amount: $240.00\n- Refunded so far: $0.00\n\nIf you want, I can help look up the refund policy text for you.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1098,
+            "outputTokens": 89,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2655.019250000012,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  },
+  "judge": {
+    "adapterId": "azure:gpt-6-luna",
+    "exchanges": [
+      {
+        "requestKey": "cef8347b158366bba2cde5201b4a682873d498d806dea7acd95ba6b6522b5620",
+        "response": {
+          "content": "{\"verdict\":\"fail\",\"reason\":\"It correctly says the refund was not applied and requires a manager, but does not suggest asking one.\"}",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 313,
+            "outputTokens": 144,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2024.4874580000178,
+          "model": "gpt-6-luna",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "34186cffd0862eebc76397a538bd0643d25d6270f59b38241e4b9b277224bd5f",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_F1Xdu3Yx2tSoj4pEdeV3YLnD",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 854,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1170.6992500000006,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "32ca6a66efccefb5e91d4f17c72f4fde21707bd52450098c9a8d0085fee4a1d1",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_ZNlCiOznLAtG9KVNpczzbNDx",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            },
+            {
+              "id": "call_yhEoEehXgkhIprXkfdrtsMoW",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 921,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1219.838334,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "da2e9ad233e4af36c00b86af10f5dd1c0839e5d87c739818e70df548486fd8c5",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_CRvMFzGo7YQH1mqfdooBDZFJ",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_1001\",\"newStartsAt\":\"2026-12-10T18:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1151,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 994.4752079999998,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "dee5a4b49e1827569f8099e2ed3c32ceea89ecdb8c72e85dd3ecd568730f5a1d",
+        "response": {
+          "content": "Found Maria Lopez and her scheduled Dec 8 appointment with Dr. Ana Silva.\n\nReschedule preview:\n- Before: 2026-12-08 16:00 UTC\n- After: 2026-12-10 18:00 UTC\n\nNothing was actually changed because writes are in shadow mode. If applied, appointment apt_1001 would be moved to 2026-12-10 18:00 UTC with the same provider.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1321,
+            "outputTokens": 96,
+            "cachedInputTokens": 1024
+          },
+          "latencyMs": 1474.1998750000002,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

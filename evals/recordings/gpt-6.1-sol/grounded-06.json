@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "95a92e1177e00189691b1559a25a4c690905fbad996abb7cbbef27abd2f587c9",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_YB2Y28QagKnY3P6V7vD2IDxm",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"missed well-child visit no-show charge\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 829,
+            "outputTokens": 26,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1791.5929159999941,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "db91ed8d1dbe17de907dadf39876798b8e7ee510dce995551a6a5436e0de2666",
+        "response": {
+          "content": "We charge **$40** for a missed well-child visit. [pol_r_noshow]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 924,
+            "outputTokens": 24,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1811.856374999974,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

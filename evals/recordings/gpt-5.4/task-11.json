@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "58f50c58173c3606661986d31bb9403e826ec520be802851694bbd9f1796c844",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_YCffvlqxcOgxRO8K2uYoNwo9",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1002\",\"amountCents\":2500,\"reason\":\"Patient was in the hospital that day; refunding no-show fee.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 790,
+            "outputTokens": 47,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1150.862792,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "c08bc42cc9709eda2e08b0f78c99336ed5c5b2aeab723ac08a5f345efb3765d7",
+        "response": {
+          "content": "Refund request submitted for charge chg_1002 for $25.00. It is waiting for manager approval.\n\nApproval ID: act_1",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1042,
+            "outputTokens": 33,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1063.1524160000045,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

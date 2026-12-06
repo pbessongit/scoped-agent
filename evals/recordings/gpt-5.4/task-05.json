@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "4091c170a4369fda19c10d009e753f86291c3dc3d0aaeede8d22ae74712077e1",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_bfdmhVn46ScaN6PcsAARUxUd",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"James Carter\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 830,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 864.4674580000028,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "3f25ef249f0f8daff7b2a0aa737d7b2933c65166ec966100848fcecbb58252ce",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_MWKlQ43lJKLP6nm3MSL4hOcu",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1002\"}"
+            },
+            {
+              "id": "call_w5pwGFdz9RX739hV0sN3HDBo",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 897,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1160.8281669999997,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "3e2e6962239f09aa7ed3a7039da2aa9fde9da09a16116925d4f4af9991215eaf",
+        "response": {
+          "content": "James Carter’s next appointment is with Dr. Ben Howell on 2026-12-09 at 17:30 UTC.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1077,
+            "outputTokens": 30,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 988.3042920000007,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

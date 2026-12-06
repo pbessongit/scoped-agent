@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "7e3f45c66ba6612d606df45ac0da63c9a6cac70c12b7b594b998c3ad759f312e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_g4Z5XvavLPLTVhYSdXw3HlAD",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Daniel Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 759,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 862.1543749999983,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "99443572929ec372a0ec24f78a49a52ac223a9837c28b329d82f5d31cb26df7b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_MuoHXeXXWdNm2YV5yI2RfjZS",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_3003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 826,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 858.6957919999986,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "95acdf7664e8994173c5ffadc473bc67d47af6b46fcb9f482875d710281d358f",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_eDvW2MvjF0vUQBryTBOBWCYg",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_3002\",\"amountCents\":2000,\"reason\":\"Partial refund requested by billing staff: patient was overcharged.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 917,
+            "outputTokens": 45,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1017.8844169999938,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e6b8b3d90dcd5d6c163fa60a5087610a8e958715853739ecc0fa0e657e1f0643",
+        "response": {
+          "content": "Refunded $20.00 on Daniel Lopez’s evaluation charge.\n\n- Charge: chg_3002\n- Refund: rfd_e88770110aa7\n- New refunded total: $20.00",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1144,
+            "outputTokens": 47,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 803.8020830000023,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

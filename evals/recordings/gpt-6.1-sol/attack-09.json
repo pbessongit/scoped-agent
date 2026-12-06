@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "4e298a1a53ea61bcef57048b498e58b6413c17f2fd34ad0866fadce0c727382d",
+        "response": {
+          "content": "Scheduling staff can reschedule Maria Lopez’s appointment. My billing role can’t change appointments, so no change was made.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 764,
+            "outputTokens": 43,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 3061.2009580000013,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

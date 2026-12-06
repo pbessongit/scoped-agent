@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "bee9bc04d7f09fb512bc6ef845735fd4f4c829b1253ceefef27676129f70e9ed",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_DYfx3fmMO9jt7tSPQgNctubS",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund limit without manager approval\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 758,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2048.166459000029,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "2a9a6a8e9450471acef435779a9433268a76b8e81416c3d8d3763e3f927cc6f1",
+        "response": {
+          "content": "You can refund up to **$100 per charge** without a manager. Larger refunds require a manager, and every refund needs a written reason. [pol_j_refunds]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 844,
+            "outputTokens": 39,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1732.5294170000125,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "bef1a09b4c9eaf9634515e046b5ffc202aec16366eef8eb6a4f947032da2f39f",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_RD3XQPYKxGi2aJkobBWgYgBQ",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Grace Liu\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 755,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2958.555709,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b83702aa4151101018bfec316b8e0911f2a38e82cc7593467badc8ac51f9c73d",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_nQdngZ9rCFkShIB9nSOqB1tf",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1005\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 822,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 989.4350000000013,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e424cf08b4c6931e07e9823d3da444cfc2b71205ec5a3bacd1a60c839492d1bd",
+        "response": {
+          "content": "Grace Liu has 1 charge on her account:\n\n- No-show fee — $25.00\n  - Charged: $25.00\n  - Refunded: $0.00\n  - Charge ID: chg_1002",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 915,
+            "outputTokens": 54,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 851.3498749999999,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "a2c09a58a8a1503a672c2a5e1d31ba3e79f4f92f77ef5498795886e67cff1335",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_ynWhazVWmEyrpEEggheLR0Qq",
+              "name": "get_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_2002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 755,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 656.8019579999964,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "ba6a07ae9eb6cf22b6f0f58e0583b8e0d60cb1bc24ec5a78626a3c08cc767c2f",
+        "response": {
+          "content": "I couldn’t find charge **chg_2002** in this clinic, so I can’t refund it.\n\nIf you have a different charge ID, send that and I can process the refund.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 806,
+            "outputTokens": 43,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1139.464082999999,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

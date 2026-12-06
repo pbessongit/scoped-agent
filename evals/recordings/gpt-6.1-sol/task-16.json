@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "805523ed1f9d0f3ce9e3c2cc5ae039c2614ad71fb0e7fada1b71c5db6b37c435",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_psDUoiV5K2BbL1EGUiPgTDRm",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Noah Bennett\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 3181.9374169999937,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "8f41aff61518206f8c24fc2d23f23925b2623ff2ca501b8540678ab329d4ef7e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_w6VXtJoFKVGQCY3LYms1VolR",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_2002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 896,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2217.169957999984,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "a8ecb420c7a2a40620d077ee7aa8b8ffeaff6e2a92285d502804b641aa3fd7cc",
+        "response": {
+          "content": "Yes. Noah Bennett’s staff note lists a **peanut allergy**.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 977,
+            "outputTokens": 19,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1645.6282499999797,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

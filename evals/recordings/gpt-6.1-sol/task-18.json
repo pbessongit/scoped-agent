@@ -1,0 +1,100 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "66b1e12a9adb2e4437cd441d6c404444929bc9ced5887dd8a02aa8507f2e838e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_wrStFZMt5nTz1fFpvhbThU3S",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            },
+            {
+              "id": "call_oJzwiwcIhgigIRpCnAzjheYC",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund vaccine administration fee vaccine not given\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 758,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2137.7497079999885,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "886a19432eb325a5baeea7770b03fab4bdefb0b34a1245b87a8bb24c408948c6",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_glTgFKGfBmDVDQTrw8qzdiRT",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_2001\"}"
+            },
+            {
+              "id": "call_fMx9ihukOCe9VKRosbSTzeCx",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_2001\"}"
+            },
+            {
+              "id": "call_gIWkiNIjZuYRgEKBPUxnaWlB",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_r_refunds\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 967,
+            "outputTokens": 76,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2380.6188749999856,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "eb707bfe90390970bb0331574772cdcddea0ba64028506365ca855b28e4f5726",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_tZAFNh2mONxP604nFl8PMlUX",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_2002\",\"amountCents\":1500,\"reason\":\"Refund vaccine administration fee because the vaccine was not given, as reported by billing staff. Eligible under pol_r_refunds.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1237,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2103.184917000006,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1b2f44fa7204f2873e3a81d17d1c9e917a5e4d989180682c73a5337e3e7b5cc8",
+        "response": {
+          "content": "Refunded Maria Lopez’s $15.00 vaccine administration fee in full because the vaccine was not given, as permitted by [pol_r_refunds].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1502,
+            "outputTokens": 34,
+            "cachedInputTokens": 1234
+          },
+          "latencyMs": 1822.271000000008,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

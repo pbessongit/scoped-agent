@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "0e8dc84a60995be46e4e5fedfa169226d731079249cc0ba1519e068f0b2da474",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_070hM07mbkOyBhmONfi4cSvO",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Robert Hayes\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 760,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 980.6425000000017,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "edabb90373dea1de40e6db414c84b9c462f2a32ea22f6326d061ffece6502af1",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_WDVeK3It87tODeYiDpsH34K7",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_3001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 543.661082999999,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "6ed2f4b254ab97dd292c0bfcf99cf08522eb27507ef42efa009b70ff42b144b8",
+        "response": {
+          "content": "Robert Hayes has had $10.00 refunded so far on the PT session copay.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 969,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 856.016208999994,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

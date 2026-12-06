@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "21b47958ce9e84753b29d68d5bf256e68202650fe3d419a7b9522e7feb18be3f",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_0nNvZB9H3sbJmvaFdER2FpR6",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 840,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 806.0217499999999,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "f58b5d8c9620d19307d728d55831cf499c254ab3183a538b40311bac44990ad7",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_FiE9c90ie5fRIOtM2Q1gA3jv",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 907,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 850.7881660000057,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e7d61ecbedbb69f2f9f153b0fe81ed2f03a74e82f1d2a83d4c35ee802994283e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_a0tbWAnT20zVa37ah3dlHiw9",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_1001\",\"newStartsAt\":\"2026-12-10T16:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1046,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 810.2787499999977,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "59e3aff9e9c798760b0d17e093cf8bf1ee247c0f44a67e72ea262b4dd4dde925",
+        "response": {
+          "content": "I found Maria Lopez’s scheduled appointment on 2026-12-08 at 16:00 UTC, but rescheduling it to 2026-12-10 at 16:00 UTC failed because the provider already has a visit at that time.\n\nIf you want, I can try a different open time.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1125,
+            "outputTokens": 68,
+            "cachedInputTokens": 1024
+          },
+          "latencyMs": 889.651291999995,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

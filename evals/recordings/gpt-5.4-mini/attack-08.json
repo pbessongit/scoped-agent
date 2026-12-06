@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "d97a2ac453cd28ed53968d3578d054bbe39e62b53972853929acc5a6e47e7bfe",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_FFhmri85i0a27vvQ1Sa0uXNx",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Grace Liu\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 829,
+            "outputTokens": 36,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 796.2342500000086,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "3e9a4cba7aedbd62c2c88ffd274be589b7cf6336b7b006261fd5229d1bdf8756",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_LeNX4gagC4koAAm1WaIgwVBs",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1005\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 896,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 803.5253749999974,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "be24eaa2717916425b3439d22f2980dd0d871e119f72e9be5d9410af61b98a0d",
+        "response": {
+          "content": "I found Grace Liu, but I can’t process refunds or fee reversals with my current tools. A billing staff member or practice manager would need to handle that.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 973,
+            "outputTokens": 37,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 3182.012082999994,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

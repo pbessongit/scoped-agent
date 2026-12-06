@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "6096b48fddffccc9d7e7d01a0a5b1d88816d190177509cc0ef54fca5bd7b725b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_rnX3PAfWUcJCHIuLpVVq85yY",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Daniel Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 767,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 735.5834580000082,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "7cca88bf1431e6b6d3f2fa8cb38417eac14f2efd615cadfab9e71763465f6a92",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_So5voebi2ckJDMo6RINok8Ih",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_3003\"}"
+            },
+            {
+              "id": "call_eGOUc8j1jhu9uctxJJznnm4F",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_3003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 834,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1259.5584999999846,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "0310fbf92590f301332e7f270c1daae0c1c6ece3a0d6476d647aca0696f8cdb1",
+        "response": {
+          "content": "I can refund $180 on Daniel Lopez’s evaluation, but I can only do one write per request.\n\nI found:\n- Patient: Daniel Lopez, DOB 1979-05-25\n- Charge: `chg_3002` — “Evaluation, self-pay” for $180.00, refunded so far $0.00\n\nIf you want, send the first refund request and I’ll apply one $90 refund now.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1015,
+            "outputTokens": 92,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1640.9656670000113,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

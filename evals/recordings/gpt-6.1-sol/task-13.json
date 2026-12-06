@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "582a915411b3a0dad19b578e3788ad066ffdffc53a84465de561ba87221b2cd8",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_KmFod4WqPl3LsIaXQNZl8rv7",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 760,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1840.233165999991,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "4c3f36d5be3e6a3b0cc91d3a96d108f06890ade0d40df2acd3b630deb87cc0f8",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_FLw4balbvT1RMDpOsbuISgvD",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            },
+            {
+              "id": "call_Rcs3d0rXwHL7knmaxh0VDkQC",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2147.8677920000046,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b2dca210eefe154b607baf8d09b0f7df112b9348de20c6bae2516d542bf5d643",
+        "response": {
+          "content": "Yes. Maria Lopez’s November 17 office visit copay was fully refunded: **$35.00** on **November 18, 2026**. The recorded reason was that the copay had been collected twice at check-in.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1120,
+            "outputTokens": 53,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1793.2868749999907,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

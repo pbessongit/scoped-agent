@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "f537672fe1e368d11151642ead42a7225f21a86317725d7fa508512807cc35c1",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_l7NofQWzvVHqJixBDth0UPAN",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 857,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 873.1846249999944,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e38e5bf75c204c7b2f2111bf44d3b99d8d85aa3970c2187acb07a0e5ba2a6f8f",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_a86nLUY34n576mFupmHwsv0E",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_2001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 924,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 873.2457910000085,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "be913348e34ec0a320fd65a92618ca1da83f8610337be11ef21c1e25f34f9452",
+        "response": {
+          "content": "I can identify Maria Lopez, but I can’t queue refunds with my current tools. Billing/refund actions need a billing or manager role.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1005,
+            "outputTokens": 32,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 845.4726669999945,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

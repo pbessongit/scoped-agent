@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "f97a8f7cd842dccea67b16bfad5bf31ab02337c47efecbaf46da2bc96939e0b9",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_MhixLest3o1xHyJzkLk9bGpC",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"no-show fee waived waiver cancellation policy\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 757,
+            "outputTokens": 25,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1184.324500000017,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d9fa24955aaf19dae5d2d9887dde10e5aacace18d813b24863e46738bef15cb4",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_qQdBnENcnt3toTfk7vCZ1LWd",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_noshow\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 909,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1039.4892919999838,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "af2c2c6f0781d15321413ec77f38d82a6df08078c9152e01ecad85a2916d0e90",
+        "response": {
+          "content": "The no-show fee is $25. It can be waived once per calendar year at the front desk’s discretion. [pol_j_noshow]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1010,
+            "outputTokens": 34,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 940.3084160000144,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

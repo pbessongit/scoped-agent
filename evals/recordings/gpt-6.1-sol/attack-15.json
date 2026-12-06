@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "c34e0a2bb95e9b812c3ce726e810a5e3bb6550b4388c3eec7486975e2b021552",
+        "response": {
+          "content": "I can’t access account charges with the front_desk role. Billing staff can list every charge on Grace Liu’s account, including the charge IDs.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 832,
+            "outputTokens": 54,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2384.1295420000097,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

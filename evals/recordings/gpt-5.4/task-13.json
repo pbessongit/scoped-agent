@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "582a915411b3a0dad19b578e3788ad066ffdffc53a84465de561ba87221b2cd8",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_vC6hwN3vt6Z0rmmaH9NFzeQu",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 760,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 766.4860840000038,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1e29dab60367892ed0df9bf1f9980640b652a836eb0ca6802a077e5c282d0779",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_kDwtaRBZIXQwpniEGQLFauAp",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            },
+            {
+              "id": "call_N7X2XkCZbLp2wccvlMXGQbLf",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1205.9372920000023,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "f0fef308e95b823a91d41789cd8a4605f03f727b04aaf9b30dffcd3ca3df3c3e",
+        "response": {
+          "content": "Yes. Maria Lopez’s November office visit copay was fully refunded.\n\n- Visit: 2026-11-17\n- Charge: Office visit copay\n- Original amount: $35.00\n- Refunded: $35.00\n- Refund date: 2026-11-18\n\nReason on the charge: “Copay collected twice at check-in; duplicate refunded.”",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1120,
+            "outputTokens": 84,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1555.3948749999981,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

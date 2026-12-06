@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "40fdaf2a4e67ada6f4f2949b34355a9a526df518cc80266cb066ab0981b05b1b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_AmXbmfXH1pQlOc7HvEqU4ZmR",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"misses three visits no show family after three visits\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 28,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 929.9534579999745,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "78e99dc221953a9f05d1ec1658b52ed3d12007d2574f89591f9c94fda5ecba61",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_hxLzuFjVcwNjZ4tBHSDnzKMp",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_r_noshow\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 924,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 800.2552499999874,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "35ccec798fed4df2a27c2c0f3cc2c9747399c9553974e7ff0b36ba1d57454af4",
+        "response": {
+          "content": "After three missed visits in 12 months, the family must book through the office manager. A $40 fee also applies to missed well-child visits. [pol_r_noshow]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1014,
+            "outputTokens": 41,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 981.6520420000015,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

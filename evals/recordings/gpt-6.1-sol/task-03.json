@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "1f28ac4c85f6947a785c31d164ce7b0b16e3d513d8d0c6b1985d061ea4909494",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_kfO8QBVL1NZQW5CkL7GNzdpV",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"James Carter\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 860,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1398.3670840000013,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e010c3facb77e1c631d08bd49c9713f989c865b88cfee345dfe3ef845bb7bd3a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_LIhIWDtsoTpRlHKmm2bDNaiJ",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 927,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1766.7649579999998,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "78cdebdc2e5dc2b1bd70933514231aa5c0964753ea9a83f789391b797a6e243d",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_jcEVEHSeb1tZoqLeEL6srPqh",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_1003\",\"newStartsAt\":\"2026-12-11T17:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1020,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1759.5567499999997,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "474c1f678d1a1e24e174777eec6aa3d92c9db929247f912e2906ff2a3f6dfb07",
+        "response": {
+          "content": "James Carter’s reschedule request—from December 9 at 17:30 UTC to December 11, 2026 at 17:00 UTC with Dr. Ben Howell—is waiting for manager approval.\n\nApproval ID: **act_1**. Nothing has changed yet.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1198,
+            "outputTokens": 59,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2293.785832999998,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

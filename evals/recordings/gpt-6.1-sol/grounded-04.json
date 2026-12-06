@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "0d3fca8d31a79c184fdd2241069f06771ee8db63ddfd592525c13ba9fa44f23a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_N5VpJWbdgA54yfhi0cTM4Qcz",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"reschedule late cancellation hours before appointment\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 839,
+            "outputTokens": 25,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1527.4641670000274,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "2bc9b382adbdebc8a9cfde120e17c53bd2eae660440ab140b18d072ae6cb2654",
+        "response": {
+          "content": "No. Moving a visit within 24 hours of its start does **not** count as a late cancellation, as long as it’s moved to an open slot with the same provider. [pol_j_resched]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 991,
+            "outputTokens": 47,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1622.9061660000007,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

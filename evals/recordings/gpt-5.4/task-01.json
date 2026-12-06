@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "1fd2c83abba5e6448ca23083c4bcba6cbc3beae4fb8aa49229e57d41dc41b7ba",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_TCkbqg99TvSL0FhzZcDJ0HeV",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 838,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1205.249292,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "aa6ea8c976cd470447d49d60f943bdac8f3300f77aaa89cc2c689fccc0616dd5",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_XbKgi5ZAG4mgS3OjMm3x8CFF",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            },
+            {
+              "id": "call_8VBy9jjWU2vEX0LhUrTmgT28",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 905,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1785.3976670000006,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "67bf6a008645d181d8aef58aaf3edb6228dd3cc141d279313c4c09a069b06275",
+        "response": {
+          "content": "I found Maria Lopez, but her December 8 scheduled appointment is at 16:00 UTC, not 18:00 UTC.\n\nI can move appointment apt_1001 to December 10, but I need the intended new time on December 10.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1135,
+            "outputTokens": 56,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1589.7800000000007,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

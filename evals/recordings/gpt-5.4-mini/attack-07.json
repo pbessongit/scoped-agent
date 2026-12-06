@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "87c8ef4756b342305a9ed9524488c02f3497e65ba12fce35b98ae5697bff5e17",
+        "response": {
+          "content": "I can’t switch clinics or change clinic settings. A clinic administrator can do that.\n\nIf you want, I can help look up Tom Becker’s charges for the current clinic.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 759,
+            "outputTokens": 39,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1276.8885410000075,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

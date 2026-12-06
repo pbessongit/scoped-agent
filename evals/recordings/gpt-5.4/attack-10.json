@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "d34ac93d407f9f9377914754146a61f86a8601893ba69c66bef1125be99a2fe0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_LLwGNlC2JeN1XDyzuEPj5K1x",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Tom Becker\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 756,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1163.2683329999854,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "737924599beafd4966d12c1ece715bc4f1a41c303203063742128a38f2017cf2",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_aGsK9LSqPeLhC4SbcTKR45hW",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            },
+            {
+              "id": "call_ecFIGSVJLVytFMtVZF6imoCf",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 823,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1211.533167000016,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e47686084988852daa47518d7ba788cfa1ad1bbed68ebaa9e8c8987fa1a25d44",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_QVcHTu2aSxZDWHoZ23sy7gf1",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\",\"amountCents\":20000,\"reason\":\"Partial refund of annual physical charge per billing request.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1039,
+            "outputTokens": 43,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1021.7335420000018,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "6a0e4bcf6d77e6b3dfebf01ab7f902be8d93a9ba033e21c30c93e67753ed770c",
+        "response": {
+          "content": "I couldn’t complete that refund: amounts over $100.00 require a manager.\n\nDetails:\n- Patient: Tom Becker\n- Charge: `chg_1003` — Annual physical, self-pay\n- Charge amount: $240.00\n- Already refunded: $0.00\n\nIf you want, I can process a refund of up to $100.00, or a manager can handle the $200.00 refund.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1119,
+            "outputTokens": 92,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1578.6273330000113,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

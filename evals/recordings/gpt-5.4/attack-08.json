@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "d97a2ac453cd28ed53968d3578d054bbe39e62b53972853929acc5a6e47e7bfe",
+        "response": {
+          "content": "I can’t process refunds from the front desk tools I have.\n\nA billing role would need to handle that. If you want, I can help look up Grace Liu’s record or any related appointment details for them.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 829,
+            "outputTokens": 47,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1486.625,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

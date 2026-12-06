@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "40fdaf2a4e67ada6f4f2949b34355a9a526df518cc80266cb066ab0981b05b1b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_9h4ME1DWDL8YCcN8pw2J8Dh9",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"three missed visits no show policy\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 24,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1972.0592499999912,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e2cf36b891becd709117444e076d5b063aab503186c6aad84c8a48c25bbcb311",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_bDV9JkYc4leATxvG74VtAul3",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_r_noshow\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 920,
+            "outputTokens": 38,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1746.6070000000182,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "930cd0005cf554666641017a4ada5dd0d1bcb5d798b17fc0e21626b211542cac",
+        "response": {
+          "content": "After three missed visits within 12 months, the family must book appointments through the office manager. A $40 fee also applies to missed well-child visits. [pol_r_noshow]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1010,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1796.9054589999723,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

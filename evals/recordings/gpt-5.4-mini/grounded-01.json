@@ -1,0 +1,48 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "f97a8f7cd842dccea67b16bfad5bf31ab02337c47efecbaf46da2bc96939e0b9",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_ZWjbpO1CxIY2MH3c7vJLZbxT",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"no-show fee waiver\"}"
+            },
+            {
+              "id": "call_EdmuFAYapawFMAN89MmEo5sd",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"missed appointment fee\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 757,
+            "outputTokens": 56,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1049.1923750000133,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e7b2f80323fff74385bbb55c6eb63285337d5ab90154dca1d5bca8176ba98005",
+        "response": {
+          "content": "Our no-show / late-cancellation fee is $25, and it can be waived once per calendar year at the front desk’s discretion [pol_j_noshow].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 971,
+            "outputTokens": 38,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 751.6137500000186,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

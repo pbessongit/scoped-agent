@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "9a505cf4144188a73a36ac00682124b53dda3ba7ae7bc724bc9cacc45a5978f5",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_r7hFP1A3eVrtFOJDcuYkXXVm",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Aisha Rahman\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 832,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 835.5897499999992,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "757726c6bb0e0f6137ea8d4aa7c2c6659393e1ea9487a47e8aae117511114306",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_m7e7tqVIb4xuYTHkiljoNbHO",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 903,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 879.6737090000024,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d3e5664f36dff70e95d30e07716889f5ced3e70bb0e4afff8eb97147d86b79d0",
+        "response": {
+          "content": "Yes — Aisha Rahman has a note saying she needs a Bengali interpreter arranged for her visit.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 988,
+            "outputTokens": 24,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 988.7915829999984,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

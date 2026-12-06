@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "4091c170a4369fda19c10d009e753f86291c3dc3d0aaeede8d22ae74712077e1",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_THD7roUkK26hPAuH9PB5RuGl",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"James Carter\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 830,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1977.7174579999992,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "669c9b411eb27932878b45ea343d5af435f01d86485168a4f84ec8dee53cb5ff",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Hkr5Yeyn8Aj3OL9j8c71ZPYI",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 897,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1703.4091659999976,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "6fa6986e70d7ad509e955c0bcb91e197415e8812a32679d5f9a0480fb41eb1ea",
+        "response": {
+          "content": "James Carter is seeing **Dr. Ben Howell** at his next appointment on **December 9, 2026, at 17:30 UTC**.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 990,
+            "outputTokens": 36,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1479.9803339999999,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

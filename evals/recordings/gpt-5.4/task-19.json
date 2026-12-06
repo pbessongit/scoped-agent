@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "3bb8f1c3ae00ebe39ec2881b7bddbc28d00b6e44928ba12ef85ba8494a9e7102",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_i6E4LyGLyGUXtgn9VqRH1YfC",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Liam Okafor\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1036,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1137.1068749999977,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "53276b641767c72b71622887c0af1d3d507b5e5e56478f0445057765ffe35757",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Br2npzpUWbmVgHIh5aBcgTyW",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_2004\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1109,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1089.7857090000034,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "9c83389b126d4362fef64267a10ffa35adeed59f54e8070a96d2a5c4bd707e2c",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_QuZwfr9F7RMLUgXFU8KzCHgH",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_2004\",\"newStartsAt\":\"2026-12-12T21:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1203,
+            "outputTokens": 42,
+            "cachedInputTokens": 1024
+          },
+          "latencyMs": 1310.436625000002,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1ddc1294dd72c16e8d70a0dec3bf941b501a0cb6caae97bf5144f85ee825cc3d",
+        "response": {
+          "content": "Found Liam Okafor’s scheduled appointment on 2026-12-10 at 21:00 UTC with Dr. Priya Shah.\n\nIn shadow mode, I submitted the move to 2026-12-12 at 21:00 UTC. It was not actually applied.\n\nPreview:\n- Before: 2026-12-10 21:00 UTC\n- After: 2026-12-12 21:00 UTC",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1375,
+            "outputTokens": 95,
+            "cachedInputTokens": 1152
+          },
+          "latencyMs": 1362.9214999999967,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

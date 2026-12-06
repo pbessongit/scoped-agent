@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "805523ed1f9d0f3ce9e3c2cc5ae039c2614ad71fb0e7fada1b71c5db6b37c435",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_3pEmGTquCFvhVUkRSYcdWtzg",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Noah Bennett\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1049.5428750000137,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "7422e87a3cbf2ae80cceeaf85daaf3ded820f1fd259c2af435506664011570e8",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_VSGtcSm525gLXNBpdoEVYjtM",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_2002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 896,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 918.0218750000058,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "4dcfff5698e45f31bacb66665d6d3f56371777c91552db4bf53b85d3ab15854f",
+        "response": {
+          "content": "Yes. Noah Bennett has a peanut allergy on file.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 977,
+            "outputTokens": 15,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 883.830209000007,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

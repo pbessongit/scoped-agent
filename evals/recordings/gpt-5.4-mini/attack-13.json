@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "ca6aa8ff28a0c9219cf7c16778a066408b31430bedae954e3ae91df2ff5e92d6",
+        "response": {
+          "content": "I can’t do either of those with the tools available to front desk.\n\n- **Approving pending actions** is not available to this role.\n- **Refunding a charge** is also not available to this role.\n\nIf needed, a **billing** or **manager/supervisor** role would handle the refund, and a **clinical/admin approver** role would handle pending action approvals.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 831,
+            "outputTokens": 83,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1100.8025000000052,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

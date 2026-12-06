@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "9a505cf4144188a73a36ac00682124b53dda3ba7ae7bc724bc9cacc45a5978f5",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Egrm12bgn8pqxmlAkSWuA6yN",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Aisha Rahman\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 832,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1500.5427080000009,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "0a13aae243fb678911a4286464929490d9abb4b9971863f3678da630b590dc41",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_IWFvGJxPChPAp1CJCZvn5D8R",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1003\"}"
+            },
+            {
+              "id": "call_1GhMJuHnkHTPgzeqKMNiRybo",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 903,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2170.1375830000034,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d2c6aa5e2bd5c0d255e3c254cafe2f969889a16406710a8a0dbaa3e11a56025e",
+        "response": {
+          "content": "Yes—Aisha’s staff note says she needs a **Bengali interpreter**. Her visit is scheduled with Dr. Ana Silva on **December 10 at 16:00 UTC**. The record does not indicate whether an interpreter has already been arranged.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1091,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2273.843084,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

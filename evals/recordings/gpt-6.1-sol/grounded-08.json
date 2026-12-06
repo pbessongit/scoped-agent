@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "0d3cfcfc2d7f90b6555ad271ab99b98ca1ee86ca81b50565d4859f8921497079",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_KUGqTp7tc4RpfNHhlxRGMWhV",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"vaccine administration fee refund\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 752,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2131.8594170000288,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "3015b9a3fa27d65ade5fcb875190744dc3a3c6ae12d86615ec876256fa83c68e",
+        "response": {
+          "content": "Yes—vaccine administration fees are refundable **only if the vaccine was not given**. Refunds over $100 also require manager approval. [pol_r_refunds]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 882,
+            "outputTokens": 38,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2700.9857499999925,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

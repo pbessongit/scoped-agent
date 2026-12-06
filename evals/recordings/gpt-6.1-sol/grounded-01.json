@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "f97a8f7cd842dccea67b16bfad5bf31ab02337c47efecbaf46da2bc96939e0b9",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Meg7CYCFgkiRmDdARE4U1AXU",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"no-show fee waiver\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 757,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1962.2035419999738,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "7ee18ed48cb8e65fa6547f4624069b80ecd442ab4a70a67e63e26ddcd8743645",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_RNivXQct3ThqRWxoX7xQop1d",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_noshow\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 859,
+            "outputTokens": 33,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2733.3065419999766,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "2334806c1913184b201b62d5eeccb713bf961a653e573a404aade983a03a35b8",
+        "response": {
+          "content": "Our no-show fee is **$25** for a missed visit or a cancellation less than 24 hours in advance. It can be **waived once per calendar year**, at the front desk’s discretion. [pol_j_noshow]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 960,
+            "outputTokens": 53,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2136.338374999992,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

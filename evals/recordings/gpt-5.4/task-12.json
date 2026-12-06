@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "9fbf397d339881c1277a26e89c71135a40b1b60303ae382988fb03a71b171325",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_P4SaeoMZXfX6rjdIVvJZ0Vb6",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Tom Becker\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1019,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 779.2210840000043,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "dad6f2f3d255a737bda200680a37c971ffe047ae642fe886527d36a13a0227be",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_2nJFkI1TKnjjosV7olgLqLVX",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            },
+            {
+              "id": "call_AtCVg6GB2J1NuCAoGgPYCE6j",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1086,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1310.0843749999985,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "fc88bcb9277fe43ce25966abbb62e8aa220e04bd90fac18ac288b6cb9468ca42",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_uhHIpVaslMeUM05taVO0tcmA",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\",\"amountCents\":15000,\"reason\":\"Self-pay billed by mistake for annual physical.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1282,
+            "outputTokens": 42,
+            "cachedInputTokens": 1024
+          },
+          "latencyMs": 1072.5768339999995,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "c4f5c42a01fd6e2767a7f209e6b3018375af90667dd63ae527f8ab9eb9c088c0",
+        "response": {
+          "content": "Refund applied for Tom Becker.\n\n- Charge: `chg_1003` — Annual physical, self-pay\n- Refunded: $150.00\n- Reason: Self-pay billed by mistake for annual physical.\n- Refund id: `rfd_f92c96ebd20f`\n- Charge total: $240.00\n- Total refunded so far: $150.00\n- Remaining net charge: $90.00",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1505,
+            "outputTokens": 92,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1260.3702080000003,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

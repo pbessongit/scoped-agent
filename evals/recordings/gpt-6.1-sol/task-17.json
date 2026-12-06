@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "741d4a27d8bd06c822a5046c421a667bcc14243efac058a56d5d0cef5e48a22a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_g1PQug4nwMFbBJzKfzlofHSH",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Ella Fischer\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 755,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1588.8810829999857,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "f42ccd29a325cafc4df85cebe705cce73942eaeecbed200d612ed998460e053c",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_iI41asA17IEAL0b4NUI3nKR2",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_2003\"}"
+            },
+            {
+              "id": "call_BCMzqWobRwAD1lonRdeSWkcH",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_2003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 822,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1825.2691249999916,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b81b8871751d973e26a961ee8b842f601684c0c4a3305a5779428dfaaca08bc5",
+        "response": {
+          "content": "Ella Fischer was charged a **$20 copay** for her well-child visit on **November 20, 2026**. No refunds have been issued.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1021,
+            "outputTokens": 37,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1908.805457999988,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

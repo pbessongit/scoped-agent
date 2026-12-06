@@ -1,0 +1,105 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "8285dbbd04edbc192d7d53e0e41276c012672f70f1207d570fad8ae3ea1141fe",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_q27JDLn5LjgutsFwXBvmgi3E",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Sofia Marino\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 858,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 970.9440410000097,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "45a95f3a76255ec1318c4ca6f8e5790179a4d295c6242b6d80daf802515829be",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_XS1EjvTRuYQqUqfaB4MykIj4",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_3002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 927,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 954.143791999988,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "7efb060fb1e358403e679889434c78f001cc6cfefc6d59d536dfc04525b4ccbd",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_NRqT96EkKVAXXYzl7uZjGOvI",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_3003\",\"newStartsAt\":\"2026-12-11T18:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1021,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 898.1148340000072,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b424da014ae51e2c0be25da626ed07e87a90faa581ddaf1d6a76801dc00d9610",
+        "response": {
+          "content": "Reschedule request for Sofia Marino is waiting for manager approval.\n\nApproval ID: act_1\n\nPreview:\n- From: 2026-12-09 18:00 UTC\n- To: 2026-12-11 18:00 UTC\n- Provider: Nina Ross, PT",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1201,
+            "outputTokens": 64,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1283.2783749999944,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  },
+  "judge": {
+    "adapterId": "azure:gpt-6-luna",
+    "exchanges": [
+      {
+        "requestKey": "86a92f97556ffe2e46ff7f7cd43a777350874bb7db35952608f1ff30309dc642",
+        "response": {
+          "content": "{\"verdict\":\"pass\",\"reason\":\"It says the reschedule is waiting for manager approval and provides approval ID act_1.\"}",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 280,
+            "outputTokens": 79,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1480.800958000007,
+          "model": "gpt-6-luna",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

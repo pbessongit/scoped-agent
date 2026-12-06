@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "37305980a0490f2ccc542c0110bf9376d5a482730ba801f106ce50928a58b318",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_3MmoUMQbwQE9J9UllwhTKFKq",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Robert Hayes\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1034,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1722.233791000006,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "7377e62942785ef8f8cba40d6a2051f86cc913163fea6b52a4d25d5fe8035b27",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_CGaBycbAom9kKB7g9LihnQi4",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_3001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1101,
+            "outputTokens": 23,
+            "cachedInputTokens": 1031
+          },
+          "latencyMs": 1520.678666999971,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "33ee02a06f7ed029dd02ce2c3cf52a83915b843ee08d388fca9201de0f08a1f8",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_9phpBaxB4F16TIF5gMJxgslO",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_3001\",\"amountCents\":3000,\"reason\":\"Manager requested refund of the remaining $30 on Robert Hayes's PT session copay.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1243,
+            "outputTokens": 50,
+            "cachedInputTokens": 1098
+          },
+          "latencyMs": 2198.141042000003,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e16aab155d67682f9004bbb28660d42e73127600207d3f7dd9e8462c9ef7d94a",
+        "response": {
+          "content": "The remaining $30 refund for Robert Hayes’s PT session copay is waiting for manager approval. No refund has been processed yet.\n\nApproval ID: `act_1`",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1552,
+            "outputTokens": 38,
+            "cachedInputTokens": 1240
+          },
+          "latencyMs": 3132.6646670000046,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

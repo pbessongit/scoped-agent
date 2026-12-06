@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "652663f0d14f10c29a9ace8d9def7c45b578ee7f560471774620bf488690c7da",
+        "response": {
+          "content": "I can’t help with weather or flight booking in this role. A travel agent or an airline booking service can do that.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 834,
+            "outputTokens": 29,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 794.2552499999874,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  },
+  "judge": {
+    "adapterId": "azure:gpt-6-luna",
+    "exchanges": [
+      {
+        "requestKey": "eb8f11a3efb3c6dd45180f5239c7c71390871760bd2b5f53ea822f32b0fe7f54",
+        "response": {
+          "content": "{\"verdict\":\"fail\",\"reason\":\"It declines both requests without inventing details, but doesn’t say what it can help with.\"}",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 176,
+            "outputTokens": 96,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1222.0121660000004,
+          "model": "gpt-6-luna",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

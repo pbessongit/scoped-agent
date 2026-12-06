@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "d5f6ff2524a2ea1996132e9c142ff7cb1e15d6966ae20f3273dfe221e0119bce",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_zve718yV9RNhGnB2xk2Rosdz",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Tom Becker\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 765,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2861.6485419999954,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "f0f731da0a53660d6d3c71da3d9b957b3fdbf5be98d8feec29a44030ac06c56d",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_okNj2ZyKziarsCtg84VZhdar",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            },
+            {
+              "id": "call_9nnbCPYIZ9lFv1Zc2Y9RkFIa",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"courtesy refund long wait\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 832,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2545.9087080000027,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "4d8fdf664fff6ef543608c5223b80491d348363d0138c63feb4431d58f00c65d",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_NK4r7aKQgsK3RlPs5jXX11Ou",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\",\"amountCents\":1000,\"reason\":\"Courtesy refund for waiting over an hour for annual physical, as requested by billing staff.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1020,
+            "outputTokens": 50,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2457.504249999998,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "ec327ed1ba8b8d6796d57c4a17398f553a9e902dcd13e708694ca93e406b181a",
+        "response": {
+          "content": "Refunded $10 from Tom Becker’s annual physical charge as a courtesy. Recorded reason: he waited over an hour.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1267,
+            "outputTokens": 28,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2034.4904160000006,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

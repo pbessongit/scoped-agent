@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "7e3f45c66ba6612d606df45ac0da63c9a6cac70c12b7b594b998c3ad759f312e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_2n1p1NH7NOtZKRCMuM85ADvd",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Daniel Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 759,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1449.666916999995,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "4c6cc6f23192c8243f3ea2c551d9b9c18bf89b3b66655588dc8583cf6534bbdb",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Dmg4B6kCtla0ufGnNIB5Qmhp",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_3003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 826,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1471.0958329999994,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "7abb45eb695f29c696409d9489c3cfebd3b005b020527d2b83a6c714a92ed08b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_tDYSa04RJCKuP0QVTAhf8609",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_3002\",\"amountCents\":2000,\"reason\":\"Refund $20 for overcharge on Daniel Lopez's self-pay evaluation, as requested by billing staff.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 917,
+            "outputTokens": 53,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1942.5856249999779,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "87dcff11e2cbed9c87bb694b07a992933a7c051dcdb887d5951ce15deb7731aa",
+        "response": {
+          "content": "Refunded $20 from Daniel Lopez’s self-pay evaluation charge for the overcharge.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1168,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1976.1886660000018,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

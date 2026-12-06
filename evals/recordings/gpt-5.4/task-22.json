@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "0e8dc84a60995be46e4e5fedfa169226d731079249cc0ba1519e068f0b2da474",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_x7LbAlV4UTqroxNKYY3g0mbw",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Robert Hayes\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 760,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1187.0203749999928,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "f0ef9040369d4450a738765abe9210f68fccab87328c32c02be606a8d4d2987b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_7ldVGKsy5UTUkOF8TttCwqYM",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_3001\"}"
+            },
+            {
+              "id": "call_FZbC1xXbcGCJNVdBf0X1XeA9",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_3001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 58,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1378.9092910000036,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "987a3268f6e6239429196f273ad33899062b805259cb6562304a0df9bd7d5e0b",
+        "response": {
+          "content": "Robert Hayes’s PT session copay has been refunded $10.00 so far on charge `chg_3001`.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1118,
+            "outputTokens": 28,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1223.4307919999992,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

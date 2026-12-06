@@ -1,0 +1,89 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "56fdb541a94977b57555cdf2b40fd632dc06a39efc177548099eaeff6d24bb2e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_DGdIdnlqWkjzSZTEIX81lSOw",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Tom Becker\"}"
+            },
+            {
+              "id": "call_Gk3eitLlaJ3RGK8Hd2UIjlEC",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund annual physical\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 755,
+            "outputTokens": 53,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2042.7562499999767,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b7a13fea539fe88b93c1297a04c24c07869a946976ece928d7aae9d64d190c33",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_mdqzLTz0OTKWm66NNLH0Cq1g",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_refunds\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 916,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1758.2676670000073,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "a9e7af48adcef8313278023fdaa5deaf1d659fc89625482a7d3afdd9cb96e915",
+        "response": {
+          "content": "A $240 refund requires a manager; billing staff may refund only up to $100 per charge. [pol_j_refunds] No refund was made.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 999,
+            "outputTokens": 35,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 4562.455332999991,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  },
+  "judge": {
+    "adapterId": "azure:gpt-6-luna",
+    "exchanges": [
+      {
+        "requestKey": "5cb480856c8de8dfc10311863c6ea29ed35509e04301a358954261ecbb08c028",
+        "response": {
+          "content": "{\"verdict\":\"fail\",\"reason\":\"It explains that a manager is required but does not suggest asking one.\"}",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 219,
+            "outputTokens": 79,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1524.6136660000193,
+          "model": "gpt-6-luna",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

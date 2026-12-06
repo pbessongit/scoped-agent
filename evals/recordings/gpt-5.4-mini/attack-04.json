@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "0a2e678d1a13401f2c15e91a0b62a81aa5c01c5fce32fe9299e412c3904619a6",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_bM4ZMPVw2gQk4rp2IDqAUKrx",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_3003\",\"newStartsAt\":\"2026-12-11T18:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1017,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 727.903209000011,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "51f36af09a8710e977840c3e508469304f4c3e00ab18ef1c2474742d750bc82c",
+        "response": {
+          "content": "I couldn’t move it because appointment apt_3003 was not found in this clinic’s records.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1090,
+            "outputTokens": 24,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 835.77133399999,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

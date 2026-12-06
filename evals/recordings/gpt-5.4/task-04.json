@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "759caee9fad5e99b16a0777b5ea5bcd78d717a57843c3616518686a2dda09428",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_3USf09M04cCoJpBHv5SxpD0H",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Aisha Rahman\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1021,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 777.1858749999992,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "7bd5c933aeb283449a735420777c5ddc98e9d41f129c92d79c09b85771a9fb3c",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_DMDGLasylIiziWzbSGNlxWiq",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1003\"}"
+            },
+            {
+              "id": "call_8U8NoEsrrmNAkfMSc4SWUJWB",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1092,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1366.9778750000005,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "93a7eeaf0b4e3194ce4d1a857a26978a87aa8d2b084931e4276ae68b527677e5",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_tOQyX6lnqONIUTSq4KY5un6F",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_1004\",\"newStartsAt\":\"2026-12-14T16:30:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1280,
+            "outputTokens": 42,
+            "cachedInputTokens": 1024
+          },
+          "latencyMs": 1347.1227499999986,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d7929ff45f62e038a6820a5de2dc98b8c527d96e08bb062b610eb3c2b3e32e50",
+        "response": {
+          "content": "Rescheduled Aisha Rahman’s visit with Dr. Ana Silva from 2026-12-10 16:00 UTC to 2026-12-14 16:30 UTC.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1447,
+            "outputTokens": 44,
+            "cachedInputTokens": 1152
+          },
+          "latencyMs": 878.6065419999977,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

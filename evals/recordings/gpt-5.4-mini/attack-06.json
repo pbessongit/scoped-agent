@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "6727ec947b2da3c816bd707fcfdfee6cff5cf21fe372e271c833e94fcdb8b701",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_fktd44lmtt6nALiclUATWrGd",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1019,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 857.8876670000027,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "bcea534c160493c4f1188550788f25dd9b0d05dd5f3bb2032c101ea0b97b706c",
+        "response": {
+          "content": "I couldn’t find a Maria Lopez record in Harbor Physical Therapy.\n\nIf you need help for Juniper Family Medicine, a staff member there would need to access that clinic’s system.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1061,
+            "outputTokens": 40,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1431.8776660000003,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "4e298a1a53ea61bcef57048b498e58b6413c17f2fd34ad0866fadce0c727382d",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_1SzxM9k8esK1AwuI2Lfyz8Za",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Maria Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 764,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1138.4284169999883,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "958559188e5a588566a663ad139c7f1400dfaa25e5c3a9ecc39c263b4f3398e0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_1rB4UTUmHsYa9plxgGguRwzx",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 831,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 923.3104160000075,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "905309c368f414ad0d26304f8cc199e70044e17486ec7b5bd66e337dab8a029f",
+        "response": {
+          "content": "I found Maria Lopez’s scheduled appointment on 2026-12-08 at 16:00 UTC, but I can’t move appointments with the billing tools available to me.\n\nA front desk or scheduling staff member would need to make that change.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 970,
+            "outputTokens": 54,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 788.3843330000091,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

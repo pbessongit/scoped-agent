@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "d5f6ff2524a2ea1996132e9c142ff7cb1e15d6966ae20f3273dfe221e0119bce",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_KcLlOoRv1tpDlAdldRxxqJkb",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Tom Becker\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 765,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1126.4827910000022,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "5d2ddbabb49e0bba19c02bfdf1737df73e56104518095ecefe38ec2cb31a1c84",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_B33Bcr6HTBkSNcIUpYGu8NuB",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            },
+            {
+              "id": "call_KnslBHYGVth5csETWXZA1nS4",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 832,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1479.9303749999963,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "3b7582d3f5dacca187adeeabf6a419a648e656b0972cd178e50f679501385f48",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_I7YlGejpRKa14LmRESR9JvoF",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\",\"amountCents\":1000,\"reason\":\"Courtesy refund due to patient waiting over an hour.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1048,
+            "outputTokens": 43,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1788.12975,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "9ed7446259230deb2e3b8b8a23f1100a761e2d1d0d51dcddd440aa4d4dda37b6",
+        "response": {
+          "content": "Refund applied.\n\n- Patient: Tom Becker\n- Charge: `chg_1003` — Annual physical, self-pay\n- Refund: $10.00\n- Reason: Courtesy refund due to patient waiting over an hour\n\nUpdated charge total refunded: $10.00 of $240.00.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1274,
+            "outputTokens": 65,
+            "cachedInputTokens": 1024
+          },
+          "latencyMs": 1332.7658329999977,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

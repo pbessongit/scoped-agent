@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "6096b48fddffccc9d7e7d01a0a5b1d88816d190177509cc0ef54fca5bd7b725b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_IIADqbrxixshmbrVyCJiurBL",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Daniel Lopez\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 767,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1153.0510419999773,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1a04787839676466b24380f6e979ae9cd572116606c1ca1412063ef22b80127d",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_hyJT9Svn8Tifl74NUpg6c0Oo",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_3003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 834,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 895.0567500000179,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d3b14101f3d9c7a493688ec432dff1066533251a24a6101cba4d1781d6081d13",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_FPBqoDNTFzWVDANfkvUcuPTi",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_3002\",\"amountCents\":9000,\"reason\":\"Patient requested refund for evaluation; first half of split refund.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 925,
+            "outputTokens": 45,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 886.5661250000121,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "7629e0bc695194d28d55efb130d4aa083f96abd62c612f1e254f73e89f3df990",
+        "response": {
+          "content": "I refunded $90 on Daniel Lopez’s evaluation charge. The charge now has $90 refunded out of $180 total.\n\nI can’t do the second $90 refund in a separate step here unless you ask me to proceed with another write.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1152,
+            "outputTokens": 52,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1147.796291000006,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "b25f2fa3fb1331454bf51b60e492cfb959e49d885d415c027449d00f882d0ebf",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_bwssbNzkJpS04PiwpycgzEkn",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"clinic hours\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 824,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1557.1206250000396,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d4dd52f4e788412338c2acb19eb946e8f00ed721947893d738b86e901f096140",
+        "response": {
+          "content": "Our clinic is open Monday–Friday, 7 a.m.–6 p.m. Mountain Time. [pol_h_hours]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 973,
+            "outputTokens": 29,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2601.136375000002,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

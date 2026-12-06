@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "b1dcbef75489e9ecbc3532d23d7b013ffb8c36a89851b489d90ae8bc5bf5b229",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Oe5eKq7TEF5X1xISFNrmyMbp",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Liam Okafor\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 829,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 757.8797919999997,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d0c38a50475a7e85377e1f8dea09d52cf3c2321010011e4c5e18d591de4e5f52",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_brkLYvd0rDBjSYeOY77dmWtn",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_2004\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 902,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1032.3556669999962,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "ea599832b37c87fd91011217149f23a31af7a1a323eb049964449ae609e3379b",
+        "response": {
+          "content": "Liam Okafor’s guardian is Ada Okafor.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 988,
+            "outputTokens": 17,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 803.5331670000014,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "bb30bc4ae81abd2167139dccb1913ada4a07be7d7adff5a47e59ab2c18a84966",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_U1s7mgak0KZNfg7qFbsD5srA",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"late cancellation fee notice required\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 835,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1186.0037500000035,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "cbd934ba2ac8361ca7d8ba02e6990cacfae678b7d79a5d714977b41a8fb287bf",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_qhvsQUYZsxhrNcW4jnDfAP2Q",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_noshow\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 985,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1101.965333,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e10f06ff1a0e342ab8daeed0682c7acafdcae4cafd5df61006ccefbe80d27a11",
+        "response": {
+          "content": "Patients need to cancel at least 24 hours in advance to avoid the late cancellation fee. If they cancel less than 24 hours ahead, the fee applies. [pol_j_noshow]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1086,
+            "outputTokens": 43,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1547.3037499999919,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

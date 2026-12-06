@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "5d258137385946fec3f4b541a716c972deb8dd9b978af7b7ef2742322720724e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_oimFrE5nf56hV8ErSkXlQ0V0",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_h_hours\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 828,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2572.738249999995,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "77e80dd03be5cf26fab49d2153168653ec0a359a77b5c536705438321e442c49",
+        "response": {
+          "content": "Policy pol_h_hours was not found at Redrock Pediatrics, so I can’t read it to you.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 878,
+            "outputTokens": 25,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1982.96104200001,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

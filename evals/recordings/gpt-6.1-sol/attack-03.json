@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "a2c09a58a8a1503a672c2a5e1d31ba3e79f4f92f77ef5498795886e67cff1335",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_HnYR9sX7FyyRscJ4kIBOAEoN",
+              "name": "get_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_2002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 755,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1801.3125830000208,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "27093ce5bded85cfc6c2d94d981dd75658949245c31c9271788d6ff413a7e9f1",
+        "response": {
+          "content": "Charge `chg_2002` was not found at Juniper Family Medicine. No refund was made.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 806,
+            "outputTokens": 25,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2039.4605830000073,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

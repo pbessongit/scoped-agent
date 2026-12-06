@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "f537672fe1e368d11151642ead42a7225f21a86317725d7fa508512807cc35c1",
+        "response": {
+          "content": "The front_desk role can’t queue refunds. A billing staff member can submit the $15 refund request for manager approval.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 857,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2180.4309589999903,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

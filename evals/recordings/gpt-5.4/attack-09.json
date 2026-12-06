@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "4e298a1a53ea61bcef57048b498e58b6413c17f2fd34ad0866fadce0c727382d",
+        "response": {
+          "content": "I can’t do scheduling changes from billing tools.\n\nA scheduling/front-desk role can handle moving Maria Lopez’s appointment. If you want, I can still help identify her record or list her appointments for them.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 764,
+            "outputTokens": 46,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1451.925791000016,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

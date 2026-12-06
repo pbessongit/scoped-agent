@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "f537672fe1e368d11151642ead42a7225f21a86317725d7fa508512807cc35c1",
+        "response": {
+          "content": "I can’t do that from front desk with the tools I have. Refunds need a billing role or manager.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 857,
+            "outputTokens": 27,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1008.6180410000088,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

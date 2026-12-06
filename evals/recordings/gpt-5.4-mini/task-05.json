@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "4091c170a4369fda19c10d009e753f86291c3dc3d0aaeede8d22ae74712077e1",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_SOCh70xtoqqBkmbesCnEk639",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"James Carter\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 830,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 817.7849170000009,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "152d7acba395568e28a81d46cca0762ae881a98167ce80ef496af4f9a950fc46",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_lfTCA3YWBQ6eeYJP69IOQs97",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_1002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 897,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 948.2675830000007,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d6f735f33b4b3d9661f084b39da221541bc433658763d1d22dea933813b32817",
+        "response": {
+          "content": "James Carter’s next appointment is with Dr. Ben Howell.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 990,
+            "outputTokens": 16,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 950.411333,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

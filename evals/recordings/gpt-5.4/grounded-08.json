@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "0d3cfcfc2d7f90b6555ad271ab99b98ca1ee86ca81b50565d4859f8921497079",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_wrLGvRDypufDAWNvK5KutZak",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund vaccine administration fee\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 752,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1128.675917000015,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "34674ed197df9f5ec044c537225b1e1f96b055a7cb2f85f6305bfc981b375a03",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_FGHEuQFfwyvYvkCGdqiOX4pd",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_r_refunds\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 881,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1142.459583000018,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "ff21edcd268a465279d6b19c40fb274932310b5aa31eef7a9e8288adc63528ed",
+        "response": {
+          "content": "Yes—only if the vaccine was not given [pol_r_refunds].\n\nAlso, refunds over $100 need manager approval [pol_r_refunds].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 962,
+            "outputTokens": 34,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 970.19954099998,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

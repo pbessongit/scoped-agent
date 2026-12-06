@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "bb30bc4ae81abd2167139dccb1913ada4a07be7d7adff5a47e59ab2c18a84966",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_UK4jnNgx6LRg8uIcoGx2WUAA",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"late cancellation fee notice\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 835,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1665.900874999992,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "3c4fc1d2c41ce20c49815912d08284cee2759585c5d66380ff04adacfef6b114",
+        "response": {
+          "content": "Patients must cancel **at least 24 hours before the appointment** to avoid the $25 late cancellation fee. [pol_j_noshow]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 984,
+            "outputTokens": 33,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1766.7060420000344,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

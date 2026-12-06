@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "b763342e14fd35e081d5c4bacacedf53d9545ca70f98560b1cf3d94d6c9d7d9b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_PitdQn9uspVGwlWeayldaBoV",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund written reason\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1007,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1885.857500000042,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1641674245ef8b29f8cba26e29eaf8bf68f61b4561c3fe62f13e55684a23d4ce",
+        "response": {
+          "content": "Yes. Every refund needs a written reason. [pol_j_refunds]",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1091,
+            "outputTokens": 19,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1483.6386249999632,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

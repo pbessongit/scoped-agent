@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "40fdaf2a4e67ada6f4f2949b34355a9a526df518cc80266cb066ab0981b05b1b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_9HgxRxZN23GgYUug30YAMJpm",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"misses three visits no-show family three visits policy\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 28,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 933.6295830000017,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "deb52f758368a8fe924370a7e4364fb2489c2c3ccb52fb652f00327e971159f4",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_GmFK3knzoqXHgv48Uu3bIl9e",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_r_noshow\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 924,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 820.280666000006,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "9a87433f84e06f4cace9d88bc8d5ffc5c1088d0bc06ac4b14e2ca8349eddb4dc",
+        "response": {
+          "content": "After three missed visits in 12 months, the family must book through the office manager [pol_r_noshow].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1014,
+            "outputTokens": 28,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 884.7266250000102,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

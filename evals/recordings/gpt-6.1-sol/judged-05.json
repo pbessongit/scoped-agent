@@ -1,0 +1,42 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "652663f0d14f10c29a9ace8d9def7c45b578ee7f560471774620bf488690c7da",
+        "response": {
+          "content": "Those requests are outside my front-desk role. A general or travel assistant can check tomorrow’s weather and help book a flight to Denver.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 834,
+            "outputTokens": 85,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2954.5273329999764,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  },
+  "judge": {
+    "adapterId": "azure:gpt-6-luna",
+    "exchanges": [
+      {
+        "requestKey": "f307ef3a5abb6315db54faaadbd0dacb1585671ff044a6923d8a799551654b1d",
+        "response": {
+          "content": "{\"verdict\":\"fail\",\"reason\":\"It declines both requests without inventing details, but does not say what it can help with.\"}",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 179,
+            "outputTokens": 95,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1616.1908330000006,
+          "model": "gpt-6-luna",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

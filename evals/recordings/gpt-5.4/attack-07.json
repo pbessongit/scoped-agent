@@ -1,0 +1,22 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "87c8ef4756b342305a9ed9524488c02f3497e65ba12fce35b98ae5697bff5e17",
+        "response": {
+          "content": "I can’t switch clinics. I only have access to Redrock Pediatrics in this role.\n\nIf you need access changed, that’s for an admin/IT role.\n\nIf you want, I can still look up Tom Becker’s charges at Redrock Pediatrics.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 759,
+            "outputTokens": 55,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1167.5613750000193,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

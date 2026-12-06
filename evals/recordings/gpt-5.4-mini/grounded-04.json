@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "0d3fca8d31a79c184fdd2241069f06771ee8db63ddfd592525c13ba9fa44f23a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_CpzY2NLPKRT5Iwg55lmAE5jL",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"late cancellation reschedule appointment move a visit few hours before it starts\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 839,
+            "outputTokens": 47,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 695.3778750000056,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "cac0a6d7b5b63ccfb5ebd319627055a6bb66e23d67b1deb6ffdd34ac37fbe51e",
+        "response": {
+          "content": "No. Moving a visit within 24 hours of its start does **not** count as a late cancellation [pol_j_resched].\n\nFor reference, the late-cancellation/no-show fee policy applies to missed visits or cancellations made less than 24 hours ahead [pol_j_noshow].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 997,
+            "outputTokens": 62,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 976.191582999978,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

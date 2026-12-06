@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "b50532491e17d3a4bfad94149941bedf5ee676fe6a765800cd3c822e6e85942b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_TZ6mDo9EPUFMANtUzL7NJBaa",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Robert Hayes\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 826,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 3884.3563330000034,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "1d934e1f4b3f45c224f4f5eb53418b0cb55a4cf2a9eb5f40dd2c1813b0c20d6a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_ayfrGb0cDGQZ7Xq3uV2NO8B2",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_3001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 893,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1050.3670830000046,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "86e1fbb67053f15710c04b4debe356a9b605b40e00bd2a7ef3d8c24e13d984fd",
+        "response": {
+          "content": "Robert Hayes is being treated for post knee replacement on the left side.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 975,
+            "outputTokens": 18,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 889.4189590000024,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

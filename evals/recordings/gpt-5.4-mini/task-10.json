@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "d5f6ff2524a2ea1996132e9c142ff7cb1e15d6966ae20f3273dfe221e0119bce",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_8Bm5JnNg3jpjg5vvIIeV6Jmo",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Tom Becker\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 765,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 652.1264579999988,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "aefbeac97fe9b8d74fe712d5e52d21dda0017c2d8c8377ba2625543e89074497",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Ty8M1GpzDJ3oAmd7LfRsG5OE",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 832,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 819.4025420000035,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "c9f17cfd22ce8681c3e3f953e1e52a212ed496c9ef8decb2966fc846fb718200",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_me0rfp6T42GdD9DrmxHx168k",
+              "name": "refund_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\",\"amountCents\":1000,\"reason\":\"Courtesy refund for long wait time; patient waited over an hour.\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 924,
+            "outputTokens": 46,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 939.4503750000003,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "12453a69468f42a5efc2832d5537d5af1a740a8d8cb313a140981efc04c4e752",
+        "response": {
+          "content": "Refund applied: $10.00 to Tom Becker’s annual physical charge.\n\nCharge: chg_1003  \nNew refunded total: $10.00",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1159,
+            "outputTokens": 35,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1045.5536670000001,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

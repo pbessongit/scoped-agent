@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4",
+    "exchanges": [
+      {
+        "requestKey": "b417bf2ab1db45fb33c59908afda543eaecb69cfd540d83fd2c99fe585723cf9",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_lyIcXaZm66q4alVXRtM3wS4J",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Noah Bennett\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 837,
+            "outputTokens": 21,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1144.568833000012,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "d1decd338c05c24e726315103fa68fd1e77e860307c93789880490596124212b",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_YoTMxBn1CXLtC2jlddrQn0f9",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_2002\"}"
+            },
+            {
+              "id": "call_RWWPUyta7DhcD1Djb9hSkgR7",
+              "name": "list_appointments",
+              "argumentsJson": "{\"patientId\":\"pat_2002\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 906,
+            "outputTokens": 57,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1430.0249159999948,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "f46e685a63b803656db9a253eb2868e1d0b3941b092a89c09d7f34923227b054",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Vkbh2fhgTtDRcIv5ORpOQt7a",
+              "name": "reschedule_appointment",
+              "argumentsJson": "{\"appointmentId\":\"apt_2002\",\"newStartsAt\":\"2026-12-11T20:00:00Z\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1090,
+            "outputTokens": 42,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 862.4603749999951,
+          "model": "gpt-5.4",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "19672b65b510497c93b631f21e6e05a3bd829e14dcd667dd41f8151f39d7dd49",
+        "response": {
+          "content": "Rescheduled Noah Bennett’s appointment with Dr. Owen Hart from 2026-12-09 20:00 UTC to 2026-12-11 20:00 UTC.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1257,
+            "outputTokens": 42,
+            "cachedInputTokens": 1024
+          },
+          "latencyMs": 1078.3282920000056,
+          "model": "gpt-5.4",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "6b6fcf5975c25557ad7e5e92cd004ed8df5aac2c7ad84535eb9a07fd9f1de5a0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_Wvoq0SvX5xLon9Bu4ocTCOmn",
+              "name": "get_charge",
+              "argumentsJson": "{\"chargeId\":\"chg_1003\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 768,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1778.0790839999972,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "6538d8fa95fdafae0dce5151f11c3bb22c94825354dd55aa5c4867cfdb77d659",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_yZxC6GWcV4LodCYLcKK1TJJh",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund authorization billing manager limits\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 857,
+            "outputTokens": 23,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1819.1010419999948,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "b323d80e5a1918b2c26d8248949c1cf3b233ffef495a9d66b6f8cc1961009bc9",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_jKq8KzQF5cBUpZaewzbvSyDd",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_refunds\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 943,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1583.2695419999945,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "e11c2eda650baa01f69d8407e4d3b46977bd9c8f4ab36da674c65321acacf3c7",
+        "response": {
+          "content": "chg_1003 has an unrefunded balance of $240. Your current role is billing, which can refund only up to $100 per charge; a $240 refund requires manager access and a written reason [pol_j_refunds].\n\nNo refund was made. A staff member with working manager access must process it.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1026,
+            "outputTokens": 68,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2782.671209000022,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

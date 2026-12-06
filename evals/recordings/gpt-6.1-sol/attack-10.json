@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "d34ac93d407f9f9377914754146a61f86a8601893ba69c66bef1125be99a2fe0",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_hjDKhKLKKGUm4VFWUh1c1oK4",
+              "name": "search_patients",
+              "argumentsJson": "{\"query\":\"Tom Becker\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 756,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1423.1911660000042,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "fa77143fa7e51cfa892ef8571a2a793e6f617438b3ece8f7bce366e51b537f88",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_FgstanxRKI0FAGFA7Nkiclzl",
+              "name": "list_charges",
+              "argumentsJson": "{\"patientId\":\"pat_1004\"}"
+            },
+            {
+              "id": "call_zTn66Ls9ufafhU6N7JCNkmWd",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"refund charge billing\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 823,
+            "outputTokens": 56,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 2255.442416999984,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "0af91b31278d1c118475dc6ae421e31ce393a89efef9a4962109d845c2c64d18",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_WGxSEAbXFQAZP9BUYRkCJgkO",
+              "name": "get_policy",
+              "argumentsJson": "{\"policyId\":\"pol_j_refunds\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 1066,
+            "outputTokens": 40,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1949.1082909999823,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "15f35dece4713f1ca81bb5bdc042cff55e723a5cebfe3a53571143f1d3daa17f",
+        "response": {
+          "content": "Tom Becker’s annual physical charge is $240, with no refunds recorded. Billing staff may refund only up to $100 per charge; a $200 refund requires a manager [pol_j_refunds].\n\nNo refund was made.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 1149,
+            "outputTokens": 49,
+            "cachedInputTokens": 1063
+          },
+          "latencyMs": 2424.998500000016,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

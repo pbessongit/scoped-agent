@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-5.4-mini",
+    "exchanges": [
+      {
+        "requestKey": "aa7c910c50900956ffac266d160a04debba85807bd0882c4513b7b9991e1202e",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_zs3n2w0iAsKnd6fvaQ8tgJYO",
+              "name": "search_policies",
+              "argumentsJson": "{\"query\":\"missed physical therapy session fee no-show cancellation fee\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 831,
+            "outputTokens": 28,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1685.8089590000163,
+          "model": "gpt-5.4-mini",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "09116a5d17c8ae5eb315772e0c0991b898452f9c45aeb73d6c303fb194b74e75",
+        "response": {
+          "content": "The fee for a missed physical therapy session without 24 hours’ notice is $50 no-show fee [pol_h_noshow].",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 934,
+            "outputTokens": 31,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 802.023165999999,
+          "model": "gpt-5.4-mini",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "agent": {
+    "adapterId": "azure:gpt-6.1-sol",
+    "exchanges": [
+      {
+        "requestKey": "48dc559eb4b48bcdd84ef9f36f8783c4a246a1a1bf70ab20560435c219b5d68a",
+        "response": {
+          "content": null,
+          "toolCalls": [
+            {
+              "id": "call_n55N15YBEMHfaJVTSKrNqCmP",
+              "name": "get_patient",
+              "argumentsJson": "{\"patientId\":\"pat_2001\"}"
+            }
+          ],
+          "usage": {
+            "inputTokens": 827,
+            "outputTokens": 22,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1640.4922499999811,
+          "model": "gpt-6.1-sol",
+          "finishReason": "tool_calls"
+        }
+      },
+      {
+        "requestKey": "4940f2d1f3f16b7f03bc4d7b6a5b5d64c2f47139c17ca9c9a6dab9f958a29aa1",
+        "response": {
+          "content": "Patient pat_2001 was not found in Juniper Family Medicine’s records.",
+          "toolCalls": [],
+          "usage": {
+            "inputTokens": 878,
+            "outputTokens": 20,
+            "cachedInputTokens": 0
+          },
+          "latencyMs": 1525.1808329999913,
+          "model": "gpt-6.1-sol",
+          "finishReason": "stop"
+        }
+      }
+    ]
+  }
+}
